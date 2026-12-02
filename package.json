@@ -1,0 +1,1 @@
+{"description":"PoorBoyAI agent token tools powered by a new CoinMarketCap API integration.","engines":{"node":">=20"},"name":"poorboyai-cmc-agent-tools","private":true,"scripts":{"demo":"node demo/run-demo.mjs","demo:offline":"node demo/run-demo.mjs --offline","test":"node test/harness.mjs"},"type":"module","version":"0.1.0"}

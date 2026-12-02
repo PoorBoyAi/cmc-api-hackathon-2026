@@ -1,0 +1,4878 @@
+{
+  "title": "PoorBoyAI CoinMarketCap agent-tools demo evidence",
+  "mode": "LIVE_CMC_API",
+  "live": true,
+  "generated_at": "2026-12-02T14:20:23.176Z",
+  "basket": [
+    "BTC",
+    "ETH",
+    "AERO"
+  ],
+  "endpoints_used": [
+    "GET /v2/cryptocurrency/quotes/latest",
+    "GET /v1/cryptocurrency/listings/latest",
+    "GET /v1/cryptocurrency/info"
+  ],
+  "credential_handling": "CMC_API_KEY is supplied through the environment for live calls. It is not stored in this repository or evidence; request headers are recorded only as [REDACTED].",
+  "calls": [
+    {
+      "request": {
+        "method": "GET",
+        "url": "https://pro-api.coinmarketcap.com/v2/cryptocurrency/quotes/latest?convert=USD&symbol=BTC",
+        "headers": {
+          "Accept": "application/json",
+          "X-CMC_PRO_API_KEY": "[REDACTED]"
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "data": {
+            "BTC": [
+              {
+                "tags": [
+                  {
+                    "slug": "mineable",
+                    "name": "Mineable",
+                    "category": "OTHERS"
+                  },
+                  {
+                    "slug": "pow",
+                    "name": "PoW",
+                    "category": "ALGORITHM"
+                  },
+                  {
+                    "slug": "sha-256",
+                    "name": "SHA-256",
+                    "category": "ALGORITHM"
+                  },
+                  {
+                    "slug": "store-of-value",
+                    "name": "Store Of Value",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "state-channel",
+                    "name": "State Channel",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "coinbase-ventures-portfolio",
+                    "name": "Coinbase Ventures Portfolio",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "three-arrows-capital-portfolio",
+                    "name": "Three Arrows Capital Portfolio",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "polychain-capital-portfolio",
+                    "name": "Polychain Capital Portfolio",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "binance-labs-portfolio",
+                    "name": "YZi Labs Portfolio",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "blockchain-capital-portfolio",
+                    "name": "Blockchain Capital Portfolio",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "boostvc-portfolio",
+                    "name": "BoostVC Portfolio",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "cms-holdings-portfolio",
+                    "name": "CMS Holdings Portfolio",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "dcg-portfolio",
+                    "name": "DCG Portfolio",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "dragonfly-capital-portfolio",
+                    "name": "DragonFly Capital Portfolio",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "electric-capital-portfolio",
+                    "name": "Electric Capital Portfolio",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "fabric-ventures-portfolio",
+                    "name": "Fabric Ventures Portfolio",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "framework-ventures-portfolio",
+                    "name": "Framework Ventures Portfolio",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "galaxy-digital-portfolio",
+                    "name": "Galaxy Digital Portfolio",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "huobi-capital-portfolio",
+                    "name": "Huobi Capital Portfolio",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "alameda-research-portfolio",
+                    "name": "Alameda Research Portfolio",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "a16z-portfolio",
+                    "name": "a16z Portfolio",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "1confirmation-portfolio",
+                    "name": "1Confirmation Portfolio",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "winklevoss-capital-portfolio",
+                    "name": "Winklevoss Capital Portfolio",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "usv-portfolio",
+                    "name": "USV Portfolio",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "placeholder-ventures-portfolio",
+                    "name": "Placeholder Ventures Portfolio",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "pantera-capital-portfolio",
+                    "name": "Pantera Capital Portfolio",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "multicoin-capital-portfolio",
+                    "name": "Multicoin Capital Portfolio",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "paradigm-portfolio",
+                    "name": "Paradigm Portfolio",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "bitcoin-ecosystem",
+                    "name": "Bitcoin Ecosystem",
+                    "category": "PLATFORM"
+                  },
+                  {
+                    "slug": "layer-1",
+                    "name": "Layer 1",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "ftx-bankruptcy-estate",
+                    "name": "FTX Bankruptcy Estate ",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "2017-2018-alt-season",
+                    "name": "2017/18 Alt season",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "us-strategic-crypto-reserve",
+                    "name": "US Strategic Crypto Reserve",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "binance-ecosystem",
+                    "name": "Binance Ecosystem",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "binance-listing",
+                    "name": "Binance Listing",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "sec-cftc-token-taxonomy",
+                    "name": "SEC/CFTC Token Taxonomy",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "sec-cftc-digital-commodities",
+                    "name": "SEC/CFTC Digital Commodities",
+                    "category": "CATEGORY"
+                  }
+                ],
+                "id": 1,
+                "name": "Bitcoin",
+                "symbol": "BTC",
+                "slug": "bitcoin",
+                "is_active": 1,
+                "infinite_supply": false,
+                "is_fiat": 0,
+                "circulating_supply": 20119925,
+                "total_supply": 20119925,
+                "max_supply": 21000000,
+                "date_added": "2010-07-13T00:00:00.000Z",
+                "num_market_pairs": 12803,
+                "cmc_rank": 1,
+                "last_updated": "2026-12-02T14:20:17.052Z",
+                "tvl_ratio": null,
+                "platform": null,
+                "self_reported_circulating_supply": null,
+                "self_reported_market_cap": null,
+                "minted_market_cap": 1194118338293.03,
+                "quote": {
+                  "USD": {
+                    "price": 59350.03924184746,
+                    "volume_24h": 25970836761.62485,
+                    "volume_change_24h": -23.310468671262,
+                    "cex_volume_24h": 25938785032.57407,
+                    "dex_volume_24h": 32051729.050779402,
+                    "percent_change_1h": -0.905126585739,
+                    "percent_change_24h": -1.789115533804,
+                    "percent_change_7d": 1.853126919654,
+                    "percent_change_30d": -23.730228731175,
+                    "percent_change_60d": -30.003269471216,
+                    "percent_change_90d": -24.880785711319,
+                    "market_cap": 1194118338293.0278,
+                    "market_cap_dominance": 58.4105,
+                    "fully_diluted_market_cap": 1246350824078.8,
+                    "tvl": null,
+                    "last_updated": "2026-12-02T14:19:02.000Z"
+                  }
+                }
+              },
+              {
+                "tags": [
+                  {
+                    "slug": "base-ecosystem",
+                    "name": "Base Ecosystem",
+                    "category": "PLATFORM"
+                  }
+                ],
+                "id": 38552,
+                "name": "Bitcoin Base",
+                "symbol": "BTC",
+                "slug": "bitcoin-base",
+                "is_active": 1,
+                "infinite_supply": false,
+                "is_fiat": 0,
+                "circulating_supply": 20911183,
+                "total_supply": 21000000,
+                "max_supply": 21000000,
+                "date_added": "2025-10-02T08:10:36.000Z",
+                "num_market_pairs": 1,
+                "cmc_rank": 3440,
+                "last_updated": "2026-12-02T14:20:03.144Z",
+                "tvl_ratio": null,
+                "platform": {
+                  "id": 27716,
+                  "slug": "base",
+                  "name": "Base",
+                  "symbol": "-",
+                  "token_address": "0xFaF1C31F6855E91B1a905761C81A79e4966e4709"
+                },
+                "self_reported_circulating_supply": 21000000,
+                "self_reported_market_cap": 25366.85240287804,
+                "minted_market_cap": 25366.85,
+                "quote": {
+                  "USD": {
+                    "price": 0.001207945352518002,
+                    "volume_24h": 27.894308099559467,
+                    "volume_change_24h": -59.597074478754,
+                    "cex_volume_24h": 0,
+                    "dex_volume_24h": 27.894308099559467,
+                    "percent_change_1h": 0.340224387742,
+                    "percent_change_24h": -1.722837564355,
+                    "percent_change_7d": -31.997945568019,
+                    "percent_change_30d": -62.763876837907,
+                    "percent_change_60d": -67.429262921599,
+                    "percent_change_90d": -54.660085564179,
+                    "market_cap": 25259.56632050345,
+                    "market_cap_dominance": 0,
+                    "fully_diluted_market_cap": 25366.85,
+                    "tvl": null,
+                    "last_updated": "2026-12-02T14:19:02.000Z"
+                  }
+                }
+              },
+              {
+                "tags": [
+                  {
+                    "slug": "memes",
+                    "name": "Memes",
+                    "category": "INDUSTRY"
+                  },
+                  {
+                    "slug": "bnb-chain-ecosystem",
+                    "name": "BNB Chain Ecosystem",
+                    "category": "PLATFORM"
+                  }
+                ],
+                "id": 38692,
+                "name": "Bitcoin Second Chance",
+                "symbol": "BTC",
+                "slug": "bitcoin-second-chance",
+                "is_active": 1,
+                "infinite_supply": false,
+                "is_fiat": 0,
+                "circulating_supply": 20997243,
+                "total_supply": 21000000,
+                "max_supply": 21000000,
+                "date_added": "2025-10-15T09:54:01.000Z",
+                "num_market_pairs": 1,
+                "cmc_rank": 3475,
+                "last_updated": "2026-12-02T14:20:03.299Z",
+                "tvl_ratio": null,
+                "platform": {
+                  "id": 1839,
+                  "slug": "bnb",
+                  "name": "BNB Smart Chain (BEP20)",
+                  "symbol": "BNB",
+                  "token_address": "0x0afcb0065362ec8bc94902479b9d37e3fa49eda6"
+                },
+                "self_reported_circulating_supply": 21000000,
+                "self_reported_market_cap": 23046.711319301885,
+                "minted_market_cap": 23046.71,
+                "quote": {
+                  "USD": {
+                    "price": 0.00109746244377628,
+                    "volume_24h": 0,
+                    "volume_change_24h": -100,
+                    "cex_volume_24h": 0,
+                    "dex_volume_24h": 0,
+                    "percent_change_1h": 0,
+                    "percent_change_24h": -5.976409628371,
+                    "percent_change_7d": -26.506546848747,
+                    "percent_change_30d": -33.607921121486,
+                    "percent_change_60d": -47.18333155008,
+                    "percent_change_90d": -31.471845692618,
+                    "market_cap": 23043.685615344395,
+                    "market_cap_dominance": 0,
+                    "fully_diluted_market_cap": 23046.71,
+                    "tvl": null,
+                    "last_updated": "2026-12-02T14:19:02.000Z"
+                  }
+                }
+              },
+              {
+                "tags": [
+                  {
+                    "slug": "memes",
+                    "name": "Memes",
+                    "category": "INDUSTRY"
+                  },
+                  {
+                    "slug": "bnb-chain-ecosystem",
+                    "name": "BNB Chain Ecosystem",
+                    "category": "PLATFORM"
+                  }
+                ],
+                "id": 38133,
+                "name": "Bitcoin AI",
+                "symbol": "BTC",
+                "slug": "bitcoin-ai",
+                "is_active": 1,
+                "infinite_supply": false,
+                "is_fiat": 0,
+                "circulating_supply": 20982018,
+                "total_supply": 21000000,
+                "max_supply": 21000000,
+                "date_added": "2025-08-19T09:38:10.000Z",
+                "num_market_pairs": 1,
+                "cmc_rank": 3589,
+                "last_updated": "2026-12-02T14:20:03.299Z",
+                "tvl_ratio": null,
+                "platform": {
+                  "id": 1839,
+                  "slug": "bnb",
+                  "name": "BNB Smart Chain (BEP20)",
+                  "symbol": "BNB",
+                  "token_address": "0xf22aac87E08d7FC60aA89eb21110ddfE59c20854"
+                },
+                "self_reported_circulating_supply": 21000000,
+                "self_reported_market_cap": 15853.711093882472,
+                "minted_market_cap": 15853.71,
+                "quote": {
+                  "USD": {
+                    "price": 0.000754938623518213,
+                    "volume_24h": 0,
+                    "volume_change_24h": 0,
+                    "cex_volume_24h": 0,
+                    "dex_volume_24h": 0,
+                    "percent_change_1h": 0,
+                    "percent_change_24h": -0.981402165179,
+                    "percent_change_7d": -7.206926189855,
+                    "percent_change_30d": -36.03806369972,
+                    "percent_change_60d": -45.42797790035,
+                    "percent_change_90d": -56.33193928838,
+                    "market_cap": 15840.135787554367,
+                    "market_cap_dominance": 0,
+                    "fully_diluted_market_cap": 15853.71,
+                    "tvl": null,
+                    "last_updated": "2026-12-02T14:19:02.000Z"
+                  }
+                }
+              },
+              {
+                "tags": [
+                  {
+                    "slug": "memes",
+                    "name": "Memes",
+                    "category": "INDUSTRY"
+                  },
+                  {
+                    "slug": "robinhood-ecosystem",
+                    "name": "Robinhood Ecosystem",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "robinhood-memes",
+                    "name": "Robinhood Memes",
+                    "category": "CATEGORY"
+                  }
+                ],
+                "id": 42691,
+                "name": "Big Titty Coin",
+                "symbol": "BTC",
+                "slug": "big-titty-coin",
+                "is_active": 1,
+                "infinite_supply": false,
+                "is_fiat": 0,
+                "circulating_supply": 1000000000,
+                "total_supply": 1000000000,
+                "max_supply": 1000000000,
+                "date_added": "2026-10-28T09:35:00.000Z",
+                "num_market_pairs": 2,
+                "cmc_rank": 3851,
+                "last_updated": "2026-12-02T14:20:03.070Z",
+                "tvl_ratio": null,
+                "platform": {
+                  "id": 40670,
+                  "slug": "robinhood-placeholder",
+                  "name": "Robinhood Chain",
+                  "symbol": "-",
+                  "token_address": "0xA5B562D13486735D2a96D6B230489B1F33731440"
+                },
+                "self_reported_circulating_supply": 1000000000,
+                "self_reported_market_cap": 3122.882911031933,
+                "minted_market_cap": 3122.88,
+                "quote": {
+                  "USD": {
+                    "price": 0.000003122882911032,
+                    "volume_24h": 0,
+                    "volume_change_24h": 0,
+                    "cex_volume_24h": 0,
+                    "dex_volume_24h": 0,
+                    "percent_change_1h": 0,
+                    "percent_change_24h": 33.716681196449,
+                    "percent_change_7d": 36.749404630806,
+                    "percent_change_30d": -24.616215163401,
+                    "percent_change_60d": -99.985490594888,
+                    "percent_change_90d": -99.985490594888,
+                    "market_cap": 3122.882911031933,
+                    "market_cap_dominance": 0,
+                    "fully_diluted_market_cap": 3122.88,
+                    "tvl": null,
+                    "last_updated": "2026-12-02T14:19:02.000Z"
+                  }
+                }
+              },
+              {
+                "tags": [
+                  {
+                    "slug": "bnb-chain-ecosystem",
+                    "name": "BNB Chain Ecosystem",
+                    "category": "PLATFORM"
+                  }
+                ],
+                "id": 38601,
+                "name": "Bitcoin X (tokenxoff.xyz)",
+                "symbol": "BTC",
+                "slug": "bitcoin-x-tokenxoff-xyz",
+                "is_active": 1,
+                "infinite_supply": false,
+                "is_fiat": 0,
+                "circulating_supply": 0,
+                "total_supply": 21000000,
+                "max_supply": 21000000,
+                "date_added": "2025-10-07T07:49:31.000Z",
+                "num_market_pairs": 1,
+                "cmc_rank": 7022,
+                "last_updated": "2026-12-02T14:20:03.223Z",
+                "tvl_ratio": null,
+                "platform": {
+                  "id": 1839,
+                  "slug": "bnb",
+                  "name": "BNB Smart Chain (BEP20)",
+                  "symbol": "BNB",
+                  "token_address": "0x5c1b89F02CDae86EDe019d6b2AE071E456f4f804"
+                },
+                "self_reported_circulating_supply": 21000000,
+                "self_reported_market_cap": 1946.7342731255096,
+                "minted_market_cap": 1946.73,
+                "quote": {
+                  "USD": {
+                    "price": 0.000092701632053596,
+                    "volume_24h": 0,
+                    "volume_change_24h": 0,
+                    "cex_volume_24h": 0,
+                    "dex_volume_24h": 0,
+                    "percent_change_1h": 0,
+                    "percent_change_24h": 0.802708025522,
+                    "percent_change_7d": 17.691358673155,
+                    "percent_change_30d": -12.156262540254,
+                    "percent_change_60d": -2.77310594062,
+                    "percent_change_90d": 8.840897399362,
+                    "market_cap": 0,
+                    "market_cap_dominance": 0,
+                    "fully_diluted_market_cap": 1946.73,
+                    "tvl": null,
+                    "last_updated": "2026-12-02T14:19:02.000Z"
+                  }
+                }
+              },
+              {
+                "tags": [
+                  {
+                    "slug": "memes",
+                    "name": "Memes",
+                    "category": "INDUSTRY"
+                  },
+                  {
+                    "slug": "bnb-chain-ecosystem",
+                    "name": "BNB Chain Ecosystem",
+                    "category": "PLATFORM"
+                  }
+                ],
+                "id": 38650,
+                "name": "Bitcoin Inu (tokeninu.xyz)",
+                "symbol": "BTC",
+                "slug": "bitcoin-inu-tokeninu-xyz",
+                "is_active": 1,
+                "infinite_supply": false,
+                "is_fiat": 0,
+                "circulating_supply": 0,
+                "total_supply": 21000000,
+                "max_supply": 21000000,
+                "date_added": "2025-10-10T06:57:15.000Z",
+                "num_market_pairs": 1,
+                "cmc_rank": 7033,
+                "last_updated": "2026-12-02T14:20:03.269Z",
+                "tvl_ratio": null,
+                "platform": {
+                  "id": 1839,
+                  "slug": "bnb",
+                  "name": "BNB Smart Chain (BEP20)",
+                  "symbol": "BNB",
+                  "token_address": "0xe993278fF97C505098dEC831Afb9f4afF2526698"
+                },
+                "self_reported_circulating_supply": 21000000,
+                "self_reported_market_cap": 2543.3996161057876,
+                "minted_market_cap": 2543.4,
+                "quote": {
+                  "USD": {
+                    "price": 0.000121114267433609,
+                    "volume_24h": 0,
+                    "volume_change_24h": 0,
+                    "cex_volume_24h": 0,
+                    "dex_volume_24h": 0,
+                    "percent_change_1h": 0,
+                    "percent_change_24h": 0.741038921066,
+                    "percent_change_7d": 13.731760610293,
+                    "percent_change_30d": -11.624796932132,
+                    "percent_change_60d": -19.623029368925,
+                    "percent_change_90d": -12.392436276345,
+                    "market_cap": 0,
+                    "market_cap_dominance": 0,
+                    "fully_diluted_market_cap": 2543.4,
+                    "tvl": null,
+                    "last_updated": "2026-12-02T14:19:02.000Z"
+                  }
+                }
+              },
+              {
+                "tags": [
+                  {
+                    "slug": "bnb-chain-ecosystem",
+                    "name": "BNB Chain Ecosystem",
+                    "category": "PLATFORM"
+                  }
+                ],
+                "id": 39579,
+                "name": "Bitcoin Gold AI",
+                "symbol": "BTC",
+                "slug": "bitcoin-gold-ai",
+                "is_active": 1,
+                "infinite_supply": false,
+                "is_fiat": 0,
+                "circulating_supply": 0,
+                "total_supply": 21000000,
+                "max_supply": 21000000,
+                "date_added": "2026-02-13T06:38:53.000Z",
+                "num_market_pairs": 2,
+                "cmc_rank": 7171,
+                "last_updated": "2026-12-02T14:20:03.171Z",
+                "tvl_ratio": null,
+                "platform": {
+                  "id": 1839,
+                  "slug": "bnb",
+                  "name": "BNB Smart Chain (BEP20)",
+                  "symbol": "BNB",
+                  "token_address": "0x4b5ae1fb0d931cfa5cdd697da8548e4530157ad4"
+                },
+                "self_reported_circulating_supply": 21000000,
+                "self_reported_market_cap": 2688.757234175774,
+                "minted_market_cap": 2688.76,
+                "quote": {
+                  "USD": {
+                    "price": 0.000128036058770275,
+                    "volume_24h": 0,
+                    "volume_change_24h": 0,
+                    "cex_volume_24h": 0,
+                    "dex_volume_24h": 0,
+                    "percent_change_1h": 0,
+                    "percent_change_24h": -16.36091508953,
+                    "percent_change_7d": -8.499130075219,
+                    "percent_change_30d": 28.455170397323,
+                    "percent_change_60d": -12.671523288538,
+                    "percent_change_90d": -31.9071073467,
+                    "market_cap": 0,
+                    "market_cap_dominance": 0,
+                    "fully_diluted_market_cap": 2688.76,
+                    "tvl": null,
+                    "last_updated": "2026-12-02T14:19:02.000Z"
+                  }
+                }
+              },
+              {
+                "tags": [
+                  {
+                    "slug": "defi",
+                    "name": "DeFi",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "near-protocol-ecosystem",
+                    "name": "Near Protocol Ecosystem",
+                    "category": "PLATFORM"
+                  },
+                  {
+                    "slug": "rehypothecated-crypto",
+                    "name": "Rehypothecated Crypto",
+                    "category": "CATEGORY"
+                  }
+                ],
+                "id": 39556,
+                "name": "Bridged BTC (NEAR Intents)",
+                "symbol": "BTC",
+                "slug": "bridged-btc-near-intents",
+                "is_active": 1,
+                "infinite_supply": false,
+                "is_fiat": 0,
+                "circulating_supply": 0,
+                "total_supply": 61,
+                "max_supply": 61,
+                "date_added": "2026-02-09T14:51:15.000Z",
+                "num_market_pairs": 13,
+                "cmc_rank": 7772,
+                "last_updated": "2026-12-02T14:20:03.070Z",
+                "tvl_ratio": null,
+                "platform": {
+                  "id": 6535,
+                  "slug": "near-protocol",
+                  "name": "Near",
+                  "symbol": "NEAR",
+                  "token_address": "btc.omft.near"
+                },
+                "self_reported_circulating_supply": null,
+                "self_reported_market_cap": null,
+                "minted_market_cap": 3667067.07,
+                "quote": {
+                  "USD": {
+                    "price": 60115.85368234322,
+                    "volume_24h": 0,
+                    "volume_change_24h": 0,
+                    "cex_volume_24h": 0,
+                    "dex_volume_24h": 0,
+                    "percent_change_1h": -0.780859822598,
+                    "percent_change_24h": -1.627938681902,
+                    "percent_change_7d": 2.070260855639,
+                    "percent_change_30d": -23.64934273002,
+                    "percent_change_60d": -29.994381948683,
+                    "percent_change_90d": -24.873150047964,
+                    "market_cap": 0,
+                    "market_cap_dominance": 0,
+                    "fully_diluted_market_cap": 3667067.07,
+                    "tvl": null,
+                    "last_updated": "2026-12-02T14:19:02.000Z"
+                  }
+                }
+              },
+              {
+                "tags": [],
+                "id": 30938,
+                "name": "Satoshi Pumpomoto",
+                "symbol": "BTC",
+                "slug": "satoshi-pumpomoto",
+                "is_active": 0,
+                "infinite_supply": false,
+                "is_fiat": 0,
+                "circulating_supply": 0,
+                "total_supply": 21000000,
+                "max_supply": null,
+                "date_added": "2024-04-26T06:54:08.000Z",
+                "num_market_pairs": 2,
+                "cmc_rank": null,
+                "last_updated": "2025-02-18T01:30:00.000Z",
+                "tvl_ratio": null,
+                "platform": {
+                  "id": 5426,
+                  "slug": "solana",
+                  "name": "Solana",
+                  "symbol": "SOL",
+                  "token_address": "6AGNtEgBE2jph1bWFdyaqsXJ762emaP9RE17kKxEsfiV"
+                },
+                "self_reported_circulating_supply": 21000000,
+                "self_reported_market_cap": 0,
+                "minted_market_cap": 0,
+                "quote": {
+                  "USD": {
+                    "price": null,
+                    "volume_24h": 0,
+                    "volume_change_24h": 0,
+                    "cex_volume_24h": 0,
+                    "dex_volume_24h": 0,
+                    "percent_change_1h": 0,
+                    "percent_change_24h": 0,
+                    "percent_change_7d": 0,
+                    "percent_change_30d": -21.8463911,
+                    "percent_change_60d": -3.8406833,
+                    "percent_change_90d": -35.66673753,
+                    "market_cap": null,
+                    "market_cap_dominance": 0,
+                    "fully_diluted_market_cap": 4429.65,
+                    "tvl": null,
+                    "last_updated": "2026-12-02T14:19:02.000Z"
+                  }
+                }
+              },
+              {
+                "tags": [
+                  {
+                    "slug": "memes",
+                    "name": "Memes",
+                    "category": "INDUSTRY"
+                  },
+                  {
+                    "slug": "political-memes",
+                    "name": "Political Memes",
+                    "category": "CATEGORY"
+                  }
+                ],
+                "id": 32295,
+                "name": "Bullish Trump Coin",
+                "symbol": "BTC",
+                "slug": "bullish-trump-coin",
+                "is_active": 0,
+                "infinite_supply": false,
+                "is_fiat": 0,
+                "circulating_supply": 0,
+                "total_supply": 420690000000,
+                "max_supply": 420690000000,
+                "date_added": "2024-07-19T09:39:13.000Z",
+                "num_market_pairs": 1,
+                "cmc_rank": null,
+                "last_updated": "2026-10-05T16:35:00.000Z",
+                "tvl_ratio": null,
+                "platform": {
+                  "id": 1027,
+                  "slug": "ethereum",
+                  "name": "Ethereum",
+                  "symbol": "ETH",
+                  "token_address": "0x43FD9De06bb69aD771556E171f960A91c42D2955"
+                },
+                "self_reported_circulating_supply": 420690000000,
+                "self_reported_market_cap": 0,
+                "minted_market_cap": 13336.26,
+                "quote": {
+                  "USD": {
+                    "price": null,
+                    "volume_24h": 0,
+                    "volume_change_24h": 0,
+                    "cex_volume_24h": 0,
+                    "dex_volume_24h": 0,
+                    "percent_change_1h": 0,
+                    "percent_change_24h": 0,
+                    "percent_change_7d": -3.03149395,
+                    "percent_change_30d": 1.01486357,
+                    "percent_change_60d": 23.78284453,
+                    "percent_change_90d": 23.78284453,
+                    "market_cap": null,
+                    "market_cap_dominance": 0,
+                    "fully_diluted_market_cap": 13336.26,
+                    "tvl": null,
+                    "last_updated": "2026-12-02T14:19:02.000Z"
+                  }
+                }
+              },
+              {
+                "tags": [
+                  {
+                    "slug": "memes",
+                    "name": "Memes",
+                    "category": "INDUSTRY"
+                  },
+                  {
+                    "slug": "solana-ecosystem",
+                    "name": "Solana Ecosystem",
+                    "category": "PLATFORM"
+                  }
+                ],
+                "id": 31652,
+                "name": "batcat",
+                "symbol": "BTC",
+                "slug": "batcat",
+                "is_active": 0,
+                "infinite_supply": false,
+                "is_fiat": 0,
+                "circulating_supply": 0,
+                "total_supply": 1000000000,
+                "max_supply": null,
+                "date_added": "2024-06-06T09:25:57.000Z",
+                "num_market_pairs": 4,
+                "cmc_rank": null,
+                "last_updated": "2026-06-30T14:49:00.000Z",
+                "tvl_ratio": null,
+                "platform": {
+                  "id": 5426,
+                  "slug": "solana",
+                  "name": "Solana",
+                  "symbol": "SOL",
+                  "token_address": "EtBc6gkCvsB9c6f5wSbwG8wPjRqXMB5euptK6bqG1R4X"
+                },
+                "self_reported_circulating_supply": 999939377,
+                "self_reported_market_cap": 0,
+                "minted_market_cap": 10626.48,
+                "quote": {
+                  "USD": {
+                    "price": null,
+                    "volume_24h": 0,
+                    "volume_change_24h": 0,
+                    "cex_volume_24h": 0,
+                    "dex_volume_24h": 0,
+                    "percent_change_1h": 0,
+                    "percent_change_24h": 0,
+                    "percent_change_7d": -2.92475775,
+                    "percent_change_30d": -25.24898173,
+                    "percent_change_60d": -19.18802864,
+                    "percent_change_90d": -18.2077878,
+                    "market_cap": null,
+                    "market_cap_dominance": 0,
+                    "fully_diluted_market_cap": 10626.48,
+                    "tvl": null,
+                    "last_updated": "2026-12-02T14:19:02.000Z"
+                  }
+                }
+              },
+              {
+                "tags": [
+                  {
+                    "slug": "memes",
+                    "name": "Memes",
+                    "category": "INDUSTRY"
+                  }
+                ],
+                "id": 34316,
+                "name": "HarryPotterTrumpSonic100Inu",
+                "symbol": "BTC",
+                "slug": "harrypottertrumpsonic100inu",
+                "is_active": 0,
+                "infinite_supply": false,
+                "is_fiat": 0,
+                "circulating_supply": 0,
+                "total_supply": 1000420069,
+                "max_supply": 1000420069,
+                "date_added": "2024-11-29T10:04:10.000Z",
+                "num_market_pairs": 2,
+                "cmc_rank": null,
+                "last_updated": "2026-06-10T20:53:00.000Z",
+                "tvl_ratio": null,
+                "platform": {
+                  "id": 1027,
+                  "slug": "ethereum",
+                  "name": "Ethereum",
+                  "symbol": "ETH",
+                  "token_address": "0x7099aB9E42Fa7327a6b15E0a0c120c3e50d11BeC"
+                },
+                "self_reported_circulating_supply": 1000420069,
+                "self_reported_market_cap": 0,
+                "minted_market_cap": 9248.63,
+                "quote": {
+                  "USD": {
+                    "price": null,
+                    "volume_24h": 0,
+                    "volume_change_24h": 0,
+                    "cex_volume_24h": 0,
+                    "dex_volume_24h": 0,
+                    "percent_change_1h": 0,
+                    "percent_change_24h": 0,
+                    "percent_change_7d": -13.12986524,
+                    "percent_change_30d": -39.24997616,
+                    "percent_change_60d": -49.47258571,
+                    "percent_change_90d": -49.47258571,
+                    "market_cap": null,
+                    "market_cap_dominance": 0,
+                    "fully_diluted_market_cap": 9248.63,
+                    "tvl": null,
+                    "last_updated": "2026-12-02T14:19:02.000Z"
+                  }
+                }
+              },
+              {
+                "tags": [],
+                "id": 31469,
+                "name": "Boost Trump Campaign",
+                "symbol": "BTC",
+                "slug": "boost-trump-campaign",
+                "is_active": 0,
+                "infinite_supply": false,
+                "is_fiat": 0,
+                "circulating_supply": 0,
+                "total_supply": 420690000000,
+                "max_supply": 420690000000,
+                "date_added": "2024-05-27T11:52:59.000Z",
+                "num_market_pairs": 3,
+                "cmc_rank": null,
+                "last_updated": "2025-12-17T07:43:00.000Z",
+                "tvl_ratio": null,
+                "platform": {
+                  "id": 1027,
+                  "slug": "ethereum",
+                  "name": "Ethereum",
+                  "symbol": "ETH",
+                  "token_address": "0x300e0d87f8c95d90cfe4b809baa3a6c90e83b850"
+                },
+                "self_reported_circulating_supply": 420690000000,
+                "self_reported_market_cap": 0,
+                "minted_market_cap": 19000.55,
+                "quote": {
+                  "USD": {
+                    "price": null,
+                    "volume_24h": 0,
+                    "volume_change_24h": 0,
+                    "cex_volume_24h": 0,
+                    "dex_volume_24h": 0,
+                    "percent_change_1h": 0,
+                    "percent_change_24h": 0,
+                    "percent_change_7d": 0,
+                    "percent_change_30d": 0,
+                    "percent_change_60d": 0,
+                    "percent_change_90d": 0,
+                    "market_cap": null,
+                    "market_cap_dominance": 0,
+                    "fully_diluted_market_cap": 19000.55,
+                    "tvl": null,
+                    "last_updated": "2026-12-02T14:19:02.000Z"
+                  }
+                }
+              }
+            ]
+          },
+          "status": {
+            "timestamp": "2026-12-02T14:20:19.624Z",
+            "error_code": 0,
+            "error_message": null,
+            "elapsed": 5,
+            "credit_count": 1,
+            "notice": null
+          }
+        }
+      }
+    },
+    {
+      "request": {
+        "method": "GET",
+        "url": "https://pro-api.coinmarketcap.com/v2/cryptocurrency/quotes/latest?convert=USD&symbol=BTC",
+        "headers": {
+          "Accept": "application/json",
+          "X-CMC_PRO_API_KEY": "[REDACTED]"
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "data": {
+            "BTC": [
+              {
+                "tags": [
+                  {
+                    "slug": "mineable",
+                    "name": "Mineable",
+                    "category": "OTHERS"
+                  },
+                  {
+                    "slug": "pow",
+                    "name": "PoW",
+                    "category": "ALGORITHM"
+                  },
+                  {
+                    "slug": "sha-256",
+                    "name": "SHA-256",
+                    "category": "ALGORITHM"
+                  },
+                  {
+                    "slug": "store-of-value",
+                    "name": "Store Of Value",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "state-channel",
+                    "name": "State Channel",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "coinbase-ventures-portfolio",
+                    "name": "Coinbase Ventures Portfolio",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "three-arrows-capital-portfolio",
+                    "name": "Three Arrows Capital Portfolio",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "polychain-capital-portfolio",
+                    "name": "Polychain Capital Portfolio",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "binance-labs-portfolio",
+                    "name": "YZi Labs Portfolio",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "blockchain-capital-portfolio",
+                    "name": "Blockchain Capital Portfolio",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "boostvc-portfolio",
+                    "name": "BoostVC Portfolio",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "cms-holdings-portfolio",
+                    "name": "CMS Holdings Portfolio",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "dcg-portfolio",
+                    "name": "DCG Portfolio",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "dragonfly-capital-portfolio",
+                    "name": "DragonFly Capital Portfolio",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "electric-capital-portfolio",
+                    "name": "Electric Capital Portfolio",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "fabric-ventures-portfolio",
+                    "name": "Fabric Ventures Portfolio",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "framework-ventures-portfolio",
+                    "name": "Framework Ventures Portfolio",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "galaxy-digital-portfolio",
+                    "name": "Galaxy Digital Portfolio",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "huobi-capital-portfolio",
+                    "name": "Huobi Capital Portfolio",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "alameda-research-portfolio",
+                    "name": "Alameda Research Portfolio",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "a16z-portfolio",
+                    "name": "a16z Portfolio",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "1confirmation-portfolio",
+                    "name": "1Confirmation Portfolio",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "winklevoss-capital-portfolio",
+                    "name": "Winklevoss Capital Portfolio",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "usv-portfolio",
+                    "name": "USV Portfolio",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "placeholder-ventures-portfolio",
+                    "name": "Placeholder Ventures Portfolio",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "pantera-capital-portfolio",
+                    "name": "Pantera Capital Portfolio",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "multicoin-capital-portfolio",
+                    "name": "Multicoin Capital Portfolio",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "paradigm-portfolio",
+                    "name": "Paradigm Portfolio",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "bitcoin-ecosystem",
+                    "name": "Bitcoin Ecosystem",
+                    "category": "PLATFORM"
+                  },
+                  {
+                    "slug": "layer-1",
+                    "name": "Layer 1",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "ftx-bankruptcy-estate",
+                    "name": "FTX Bankruptcy Estate ",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "2017-2018-alt-season",
+                    "name": "2017/18 Alt season",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "us-strategic-crypto-reserve",
+                    "name": "US Strategic Crypto Reserve",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "binance-ecosystem",
+                    "name": "Binance Ecosystem",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "binance-listing",
+                    "name": "Binance Listing",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "sec-cftc-token-taxonomy",
+                    "name": "SEC/CFTC Token Taxonomy",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "sec-cftc-digital-commodities",
+                    "name": "SEC/CFTC Digital Commodities",
+                    "category": "CATEGORY"
+                  }
+                ],
+                "id": 1,
+                "name": "Bitcoin",
+                "symbol": "BTC",
+                "slug": "bitcoin",
+                "is_active": 1,
+                "infinite_supply": false,
+                "is_fiat": 0,
+                "circulating_supply": 20119925,
+                "total_supply": 20119925,
+                "max_supply": 21000000,
+                "date_added": "2010-07-13T00:00:00.000Z",
+                "num_market_pairs": 12803,
+                "cmc_rank": 1,
+                "last_updated": "2026-12-02T14:20:17.052Z",
+                "tvl_ratio": null,
+                "platform": null,
+                "self_reported_circulating_supply": null,
+                "self_reported_market_cap": null,
+                "minted_market_cap": 1194118338293.03,
+                "quote": {
+                  "USD": {
+                    "price": 59350.03924184746,
+                    "volume_24h": 25970836761.62485,
+                    "volume_change_24h": -23.310468671262,
+                    "cex_volume_24h": 25938785032.57407,
+                    "dex_volume_24h": 32051729.050779402,
+                    "percent_change_1h": -0.905126585739,
+                    "percent_change_24h": -1.789115533804,
+                    "percent_change_7d": 1.853126919654,
+                    "percent_change_30d": -23.730228731175,
+                    "percent_change_60d": -30.003269471216,
+                    "percent_change_90d": -24.880785711319,
+                    "market_cap": 1194118338293.0278,
+                    "market_cap_dominance": 58.4105,
+                    "fully_diluted_market_cap": 1246350824078.8,
+                    "tvl": null,
+                    "last_updated": "2026-12-02T14:19:02.000Z"
+                  }
+                }
+              },
+              {
+                "tags": [
+                  {
+                    "slug": "base-ecosystem",
+                    "name": "Base Ecosystem",
+                    "category": "PLATFORM"
+                  }
+                ],
+                "id": 38552,
+                "name": "Bitcoin Base",
+                "symbol": "BTC",
+                "slug": "bitcoin-base",
+                "is_active": 1,
+                "infinite_supply": false,
+                "is_fiat": 0,
+                "circulating_supply": 20911183,
+                "total_supply": 21000000,
+                "max_supply": 21000000,
+                "date_added": "2025-10-02T08:10:36.000Z",
+                "num_market_pairs": 1,
+                "cmc_rank": 3440,
+                "last_updated": "2026-12-02T14:20:03.144Z",
+                "tvl_ratio": null,
+                "platform": {
+                  "id": 27716,
+                  "slug": "base",
+                  "name": "Base",
+                  "symbol": "-",
+                  "token_address": "0xFaF1C31F6855E91B1a905761C81A79e4966e4709"
+                },
+                "self_reported_circulating_supply": 21000000,
+                "self_reported_market_cap": 25366.85240287804,
+                "minted_market_cap": 25366.85,
+                "quote": {
+                  "USD": {
+                    "price": 0.001207945352518002,
+                    "volume_24h": 27.894308099559467,
+                    "volume_change_24h": -59.597074478754,
+                    "cex_volume_24h": 0,
+                    "dex_volume_24h": 27.894308099559467,
+                    "percent_change_1h": 0.340224387742,
+                    "percent_change_24h": -1.722837564355,
+                    "percent_change_7d": -31.997945568019,
+                    "percent_change_30d": -62.763876837907,
+                    "percent_change_60d": -67.429262921599,
+                    "percent_change_90d": -54.660085564179,
+                    "market_cap": 25259.56632050345,
+                    "market_cap_dominance": 0,
+                    "fully_diluted_market_cap": 25366.85,
+                    "tvl": null,
+                    "last_updated": "2026-12-02T14:19:02.000Z"
+                  }
+                }
+              },
+              {
+                "tags": [
+                  {
+                    "slug": "memes",
+                    "name": "Memes",
+                    "category": "INDUSTRY"
+                  },
+                  {
+                    "slug": "bnb-chain-ecosystem",
+                    "name": "BNB Chain Ecosystem",
+                    "category": "PLATFORM"
+                  }
+                ],
+                "id": 38692,
+                "name": "Bitcoin Second Chance",
+                "symbol": "BTC",
+                "slug": "bitcoin-second-chance",
+                "is_active": 1,
+                "infinite_supply": false,
+                "is_fiat": 0,
+                "circulating_supply": 20997243,
+                "total_supply": 21000000,
+                "max_supply": 21000000,
+                "date_added": "2025-10-15T09:54:01.000Z",
+                "num_market_pairs": 1,
+                "cmc_rank": 3475,
+                "last_updated": "2026-12-02T14:20:03.299Z",
+                "tvl_ratio": null,
+                "platform": {
+                  "id": 1839,
+                  "slug": "bnb",
+                  "name": "BNB Smart Chain (BEP20)",
+                  "symbol": "BNB",
+                  "token_address": "0x0afcb0065362ec8bc94902479b9d37e3fa49eda6"
+                },
+                "self_reported_circulating_supply": 21000000,
+                "self_reported_market_cap": 23046.711319301885,
+                "minted_market_cap": 23046.71,
+                "quote": {
+                  "USD": {
+                    "price": 0.00109746244377628,
+                    "volume_24h": 0,
+                    "volume_change_24h": -100,
+                    "cex_volume_24h": 0,
+                    "dex_volume_24h": 0,
+                    "percent_change_1h": 0,
+                    "percent_change_24h": -5.976409628371,
+                    "percent_change_7d": -26.506546848747,
+                    "percent_change_30d": -33.607921121486,
+                    "percent_change_60d": -47.18333155008,
+                    "percent_change_90d": -31.471845692618,
+                    "market_cap": 23043.685615344395,
+                    "market_cap_dominance": 0,
+                    "fully_diluted_market_cap": 23046.71,
+                    "tvl": null,
+                    "last_updated": "2026-12-02T14:19:02.000Z"
+                  }
+                }
+              },
+              {
+                "tags": [
+                  {
+                    "slug": "memes",
+                    "name": "Memes",
+                    "category": "INDUSTRY"
+                  },
+                  {
+                    "slug": "bnb-chain-ecosystem",
+                    "name": "BNB Chain Ecosystem",
+                    "category": "PLATFORM"
+                  }
+                ],
+                "id": 38133,
+                "name": "Bitcoin AI",
+                "symbol": "BTC",
+                "slug": "bitcoin-ai",
+                "is_active": 1,
+                "infinite_supply": false,
+                "is_fiat": 0,
+                "circulating_supply": 20982018,
+                "total_supply": 21000000,
+                "max_supply": 21000000,
+                "date_added": "2025-08-19T09:38:10.000Z",
+                "num_market_pairs": 1,
+                "cmc_rank": 3589,
+                "last_updated": "2026-12-02T14:20:03.299Z",
+                "tvl_ratio": null,
+                "platform": {
+                  "id": 1839,
+                  "slug": "bnb",
+                  "name": "BNB Smart Chain (BEP20)",
+                  "symbol": "BNB",
+                  "token_address": "0xf22aac87E08d7FC60aA89eb21110ddfE59c20854"
+                },
+                "self_reported_circulating_supply": 21000000,
+                "self_reported_market_cap": 15853.711093882472,
+                "minted_market_cap": 15853.71,
+                "quote": {
+                  "USD": {
+                    "price": 0.000754938623518213,
+                    "volume_24h": 0,
+                    "volume_change_24h": 0,
+                    "cex_volume_24h": 0,
+                    "dex_volume_24h": 0,
+                    "percent_change_1h": 0,
+                    "percent_change_24h": -0.981402165179,
+                    "percent_change_7d": -7.206926189855,
+                    "percent_change_30d": -36.03806369972,
+                    "percent_change_60d": -45.42797790035,
+                    "percent_change_90d": -56.33193928838,
+                    "market_cap": 15840.135787554367,
+                    "market_cap_dominance": 0,
+                    "fully_diluted_market_cap": 15853.71,
+                    "tvl": null,
+                    "last_updated": "2026-12-02T14:19:02.000Z"
+                  }
+                }
+              },
+              {
+                "tags": [
+                  {
+                    "slug": "memes",
+                    "name": "Memes",
+                    "category": "INDUSTRY"
+                  },
+                  {
+                    "slug": "robinhood-ecosystem",
+                    "name": "Robinhood Ecosystem",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "robinhood-memes",
+                    "name": "Robinhood Memes",
+                    "category": "CATEGORY"
+                  }
+                ],
+                "id": 42691,
+                "name": "Big Titty Coin",
+                "symbol": "BTC",
+                "slug": "big-titty-coin",
+                "is_active": 1,
+                "infinite_supply": false,
+                "is_fiat": 0,
+                "circulating_supply": 1000000000,
+                "total_supply": 1000000000,
+                "max_supply": 1000000000,
+                "date_added": "2026-10-28T09:35:00.000Z",
+                "num_market_pairs": 2,
+                "cmc_rank": 3851,
+                "last_updated": "2026-12-02T14:20:03.070Z",
+                "tvl_ratio": null,
+                "platform": {
+                  "id": 40670,
+                  "slug": "robinhood-placeholder",
+                  "name": "Robinhood Chain",
+                  "symbol": "-",
+                  "token_address": "0xA5B562D13486735D2a96D6B230489B1F33731440"
+                },
+                "self_reported_circulating_supply": 1000000000,
+                "self_reported_market_cap": 3122.882911031933,
+                "minted_market_cap": 3122.88,
+                "quote": {
+                  "USD": {
+                    "price": 0.000003122882911032,
+                    "volume_24h": 0,
+                    "volume_change_24h": 0,
+                    "cex_volume_24h": 0,
+                    "dex_volume_24h": 0,
+                    "percent_change_1h": 0,
+                    "percent_change_24h": 33.716681196449,
+                    "percent_change_7d": 36.749404630806,
+                    "percent_change_30d": -24.616215163401,
+                    "percent_change_60d": -99.985490594888,
+                    "percent_change_90d": -99.985490594888,
+                    "market_cap": 3122.882911031933,
+                    "market_cap_dominance": 0,
+                    "fully_diluted_market_cap": 3122.88,
+                    "tvl": null,
+                    "last_updated": "2026-12-02T14:19:02.000Z"
+                  }
+                }
+              },
+              {
+                "tags": [
+                  {
+                    "slug": "bnb-chain-ecosystem",
+                    "name": "BNB Chain Ecosystem",
+                    "category": "PLATFORM"
+                  }
+                ],
+                "id": 38601,
+                "name": "Bitcoin X (tokenxoff.xyz)",
+                "symbol": "BTC",
+                "slug": "bitcoin-x-tokenxoff-xyz",
+                "is_active": 1,
+                "infinite_supply": false,
+                "is_fiat": 0,
+                "circulating_supply": 0,
+                "total_supply": 21000000,
+                "max_supply": 21000000,
+                "date_added": "2025-10-07T07:49:31.000Z",
+                "num_market_pairs": 1,
+                "cmc_rank": 7022,
+                "last_updated": "2026-12-02T14:20:03.223Z",
+                "tvl_ratio": null,
+                "platform": {
+                  "id": 1839,
+                  "slug": "bnb",
+                  "name": "BNB Smart Chain (BEP20)",
+                  "symbol": "BNB",
+                  "token_address": "0x5c1b89F02CDae86EDe019d6b2AE071E456f4f804"
+                },
+                "self_reported_circulating_supply": 21000000,
+                "self_reported_market_cap": 1946.7342731255096,
+                "minted_market_cap": 1946.73,
+                "quote": {
+                  "USD": {
+                    "price": 0.000092701632053596,
+                    "volume_24h": 0,
+                    "volume_change_24h": 0,
+                    "cex_volume_24h": 0,
+                    "dex_volume_24h": 0,
+                    "percent_change_1h": 0,
+                    "percent_change_24h": 0.802708025522,
+                    "percent_change_7d": 17.691358673155,
+                    "percent_change_30d": -12.156262540254,
+                    "percent_change_60d": -2.77310594062,
+                    "percent_change_90d": 8.840897399362,
+                    "market_cap": 0,
+                    "market_cap_dominance": 0,
+                    "fully_diluted_market_cap": 1946.73,
+                    "tvl": null,
+                    "last_updated": "2026-12-02T14:19:02.000Z"
+                  }
+                }
+              },
+              {
+                "tags": [
+                  {
+                    "slug": "memes",
+                    "name": "Memes",
+                    "category": "INDUSTRY"
+                  },
+                  {
+                    "slug": "bnb-chain-ecosystem",
+                    "name": "BNB Chain Ecosystem",
+                    "category": "PLATFORM"
+                  }
+                ],
+                "id": 38650,
+                "name": "Bitcoin Inu (tokeninu.xyz)",
+                "symbol": "BTC",
+                "slug": "bitcoin-inu-tokeninu-xyz",
+                "is_active": 1,
+                "infinite_supply": false,
+                "is_fiat": 0,
+                "circulating_supply": 0,
+                "total_supply": 21000000,
+                "max_supply": 21000000,
+                "date_added": "2025-10-10T06:57:15.000Z",
+                "num_market_pairs": 1,
+                "cmc_rank": 7033,
+                "last_updated": "2026-12-02T14:20:03.269Z",
+                "tvl_ratio": null,
+                "platform": {
+                  "id": 1839,
+                  "slug": "bnb",
+                  "name": "BNB Smart Chain (BEP20)",
+                  "symbol": "BNB",
+                  "token_address": "0xe993278fF97C505098dEC831Afb9f4afF2526698"
+                },
+                "self_reported_circulating_supply": 21000000,
+                "self_reported_market_cap": 2543.3996161057876,
+                "minted_market_cap": 2543.4,
+                "quote": {
+                  "USD": {
+                    "price": 0.000121114267433609,
+                    "volume_24h": 0,
+                    "volume_change_24h": 0,
+                    "cex_volume_24h": 0,
+                    "dex_volume_24h": 0,
+                    "percent_change_1h": 0,
+                    "percent_change_24h": 0.741038921066,
+                    "percent_change_7d": 13.731760610293,
+                    "percent_change_30d": -11.624796932132,
+                    "percent_change_60d": -19.623029368925,
+                    "percent_change_90d": -12.392436276345,
+                    "market_cap": 0,
+                    "market_cap_dominance": 0,
+                    "fully_diluted_market_cap": 2543.4,
+                    "tvl": null,
+                    "last_updated": "2026-12-02T14:19:02.000Z"
+                  }
+                }
+              },
+              {
+                "tags": [
+                  {
+                    "slug": "bnb-chain-ecosystem",
+                    "name": "BNB Chain Ecosystem",
+                    "category": "PLATFORM"
+                  }
+                ],
+                "id": 39579,
+                "name": "Bitcoin Gold AI",
+                "symbol": "BTC",
+                "slug": "bitcoin-gold-ai",
+                "is_active": 1,
+                "infinite_supply": false,
+                "is_fiat": 0,
+                "circulating_supply": 0,
+                "total_supply": 21000000,
+                "max_supply": 21000000,
+                "date_added": "2026-02-13T06:38:53.000Z",
+                "num_market_pairs": 2,
+                "cmc_rank": 7171,
+                "last_updated": "2026-12-02T14:20:03.171Z",
+                "tvl_ratio": null,
+                "platform": {
+                  "id": 1839,
+                  "slug": "bnb",
+                  "name": "BNB Smart Chain (BEP20)",
+                  "symbol": "BNB",
+                  "token_address": "0x4b5ae1fb0d931cfa5cdd697da8548e4530157ad4"
+                },
+                "self_reported_circulating_supply": 21000000,
+                "self_reported_market_cap": 2688.757234175774,
+                "minted_market_cap": 2688.76,
+                "quote": {
+                  "USD": {
+                    "price": 0.000128036058770275,
+                    "volume_24h": 0,
+                    "volume_change_24h": 0,
+                    "cex_volume_24h": 0,
+                    "dex_volume_24h": 0,
+                    "percent_change_1h": 0,
+                    "percent_change_24h": -16.36091508953,
+                    "percent_change_7d": -8.499130075219,
+                    "percent_change_30d": 28.455170397323,
+                    "percent_change_60d": -12.671523288538,
+                    "percent_change_90d": -31.9071073467,
+                    "market_cap": 0,
+                    "market_cap_dominance": 0,
+                    "fully_diluted_market_cap": 2688.76,
+                    "tvl": null,
+                    "last_updated": "2026-12-02T14:19:02.000Z"
+                  }
+                }
+              },
+              {
+                "tags": [
+                  {
+                    "slug": "defi",
+                    "name": "DeFi",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "near-protocol-ecosystem",
+                    "name": "Near Protocol Ecosystem",
+                    "category": "PLATFORM"
+                  },
+                  {
+                    "slug": "rehypothecated-crypto",
+                    "name": "Rehypothecated Crypto",
+                    "category": "CATEGORY"
+                  }
+                ],
+                "id": 39556,
+                "name": "Bridged BTC (NEAR Intents)",
+                "symbol": "BTC",
+                "slug": "bridged-btc-near-intents",
+                "is_active": 1,
+                "infinite_supply": false,
+                "is_fiat": 0,
+                "circulating_supply": 0,
+                "total_supply": 61,
+                "max_supply": 61,
+                "date_added": "2026-02-09T14:51:15.000Z",
+                "num_market_pairs": 13,
+                "cmc_rank": 7772,
+                "last_updated": "2026-12-02T14:20:03.070Z",
+                "tvl_ratio": null,
+                "platform": {
+                  "id": 6535,
+                  "slug": "near-protocol",
+                  "name": "Near",
+                  "symbol": "NEAR",
+                  "token_address": "btc.omft.near"
+                },
+                "self_reported_circulating_supply": null,
+                "self_reported_market_cap": null,
+                "minted_market_cap": 3667067.07,
+                "quote": {
+                  "USD": {
+                    "price": 60115.85368234322,
+                    "volume_24h": 0,
+                    "volume_change_24h": 0,
+                    "cex_volume_24h": 0,
+                    "dex_volume_24h": 0,
+                    "percent_change_1h": -0.780859822598,
+                    "percent_change_24h": -1.627938681902,
+                    "percent_change_7d": 2.070260855639,
+                    "percent_change_30d": -23.64934273002,
+                    "percent_change_60d": -29.994381948683,
+                    "percent_change_90d": -24.873150047964,
+                    "market_cap": 0,
+                    "market_cap_dominance": 0,
+                    "fully_diluted_market_cap": 3667067.07,
+                    "tvl": null,
+                    "last_updated": "2026-12-02T14:19:02.000Z"
+                  }
+                }
+              },
+              {
+                "tags": [],
+                "id": 30938,
+                "name": "Satoshi Pumpomoto",
+                "symbol": "BTC",
+                "slug": "satoshi-pumpomoto",
+                "is_active": 0,
+                "infinite_supply": false,
+                "is_fiat": 0,
+                "circulating_supply": 0,
+                "total_supply": 21000000,
+                "max_supply": null,
+                "date_added": "2024-04-26T06:54:08.000Z",
+                "num_market_pairs": 2,
+                "cmc_rank": null,
+                "last_updated": "2025-02-18T01:30:00.000Z",
+                "tvl_ratio": null,
+                "platform": {
+                  "id": 5426,
+                  "slug": "solana",
+                  "name": "Solana",
+                  "symbol": "SOL",
+                  "token_address": "6AGNtEgBE2jph1bWFdyaqsXJ762emaP9RE17kKxEsfiV"
+                },
+                "self_reported_circulating_supply": 21000000,
+                "self_reported_market_cap": 0,
+                "minted_market_cap": 0,
+                "quote": {
+                  "USD": {
+                    "price": null,
+                    "volume_24h": 0,
+                    "volume_change_24h": 0,
+                    "cex_volume_24h": 0,
+                    "dex_volume_24h": 0,
+                    "percent_change_1h": 0,
+                    "percent_change_24h": 0,
+                    "percent_change_7d": 0,
+                    "percent_change_30d": -21.8463911,
+                    "percent_change_60d": -3.8406833,
+                    "percent_change_90d": -35.66673753,
+                    "market_cap": null,
+                    "market_cap_dominance": 0,
+                    "fully_diluted_market_cap": 4429.65,
+                    "tvl": null,
+                    "last_updated": "2026-12-02T14:19:02.000Z"
+                  }
+                }
+              },
+              {
+                "tags": [
+                  {
+                    "slug": "memes",
+                    "name": "Memes",
+                    "category": "INDUSTRY"
+                  },
+                  {
+                    "slug": "political-memes",
+                    "name": "Political Memes",
+                    "category": "CATEGORY"
+                  }
+                ],
+                "id": 32295,
+                "name": "Bullish Trump Coin",
+                "symbol": "BTC",
+                "slug": "bullish-trump-coin",
+                "is_active": 0,
+                "infinite_supply": false,
+                "is_fiat": 0,
+                "circulating_supply": 0,
+                "total_supply": 420690000000,
+                "max_supply": 420690000000,
+                "date_added": "2024-07-19T09:39:13.000Z",
+                "num_market_pairs": 1,
+                "cmc_rank": null,
+                "last_updated": "2026-10-05T16:35:00.000Z",
+                "tvl_ratio": null,
+                "platform": {
+                  "id": 1027,
+                  "slug": "ethereum",
+                  "name": "Ethereum",
+                  "symbol": "ETH",
+                  "token_address": "0x43FD9De06bb69aD771556E171f960A91c42D2955"
+                },
+                "self_reported_circulating_supply": 420690000000,
+                "self_reported_market_cap": 0,
+                "minted_market_cap": 13336.26,
+                "quote": {
+                  "USD": {
+                    "price": null,
+                    "volume_24h": 0,
+                    "volume_change_24h": 0,
+                    "cex_volume_24h": 0,
+                    "dex_volume_24h": 0,
+                    "percent_change_1h": 0,
+                    "percent_change_24h": 0,
+                    "percent_change_7d": -3.03149395,
+                    "percent_change_30d": 1.01486357,
+                    "percent_change_60d": 23.78284453,
+                    "percent_change_90d": 23.78284453,
+                    "market_cap": null,
+                    "market_cap_dominance": 0,
+                    "fully_diluted_market_cap": 13336.26,
+                    "tvl": null,
+                    "last_updated": "2026-12-02T14:19:02.000Z"
+                  }
+                }
+              },
+              {
+                "tags": [
+                  {
+                    "slug": "memes",
+                    "name": "Memes",
+                    "category": "INDUSTRY"
+                  },
+                  {
+                    "slug": "solana-ecosystem",
+                    "name": "Solana Ecosystem",
+                    "category": "PLATFORM"
+                  }
+                ],
+                "id": 31652,
+                "name": "batcat",
+                "symbol": "BTC",
+                "slug": "batcat",
+                "is_active": 0,
+                "infinite_supply": false,
+                "is_fiat": 0,
+                "circulating_supply": 0,
+                "total_supply": 1000000000,
+                "max_supply": null,
+                "date_added": "2024-06-06T09:25:57.000Z",
+                "num_market_pairs": 4,
+                "cmc_rank": null,
+                "last_updated": "2026-06-30T14:49:00.000Z",
+                "tvl_ratio": null,
+                "platform": {
+                  "id": 5426,
+                  "slug": "solana",
+                  "name": "Solana",
+                  "symbol": "SOL",
+                  "token_address": "EtBc6gkCvsB9c6f5wSbwG8wPjRqXMB5euptK6bqG1R4X"
+                },
+                "self_reported_circulating_supply": 999939377,
+                "self_reported_market_cap": 0,
+                "minted_market_cap": 10626.48,
+                "quote": {
+                  "USD": {
+                    "price": null,
+                    "volume_24h": 0,
+                    "volume_change_24h": 0,
+                    "cex_volume_24h": 0,
+                    "dex_volume_24h": 0,
+                    "percent_change_1h": 0,
+                    "percent_change_24h": 0,
+                    "percent_change_7d": -2.92475775,
+                    "percent_change_30d": -25.24898173,
+                    "percent_change_60d": -19.18802864,
+                    "percent_change_90d": -18.2077878,
+                    "market_cap": null,
+                    "market_cap_dominance": 0,
+                    "fully_diluted_market_cap": 10626.48,
+                    "tvl": null,
+                    "last_updated": "2026-12-02T14:19:02.000Z"
+                  }
+                }
+              },
+              {
+                "tags": [
+                  {
+                    "slug": "memes",
+                    "name": "Memes",
+                    "category": "INDUSTRY"
+                  }
+                ],
+                "id": 34316,
+                "name": "HarryPotterTrumpSonic100Inu",
+                "symbol": "BTC",
+                "slug": "harrypottertrumpsonic100inu",
+                "is_active": 0,
+                "infinite_supply": false,
+                "is_fiat": 0,
+                "circulating_supply": 0,
+                "total_supply": 1000420069,
+                "max_supply": 1000420069,
+                "date_added": "2024-11-29T10:04:10.000Z",
+                "num_market_pairs": 2,
+                "cmc_rank": null,
+                "last_updated": "2026-06-10T20:53:00.000Z",
+                "tvl_ratio": null,
+                "platform": {
+                  "id": 1027,
+                  "slug": "ethereum",
+                  "name": "Ethereum",
+                  "symbol": "ETH",
+                  "token_address": "0x7099aB9E42Fa7327a6b15E0a0c120c3e50d11BeC"
+                },
+                "self_reported_circulating_supply": 1000420069,
+                "self_reported_market_cap": 0,
+                "minted_market_cap": 9248.63,
+                "quote": {
+                  "USD": {
+                    "price": null,
+                    "volume_24h": 0,
+                    "volume_change_24h": 0,
+                    "cex_volume_24h": 0,
+                    "dex_volume_24h": 0,
+                    "percent_change_1h": 0,
+                    "percent_change_24h": 0,
+                    "percent_change_7d": -13.12986524,
+                    "percent_change_30d": -39.24997616,
+                    "percent_change_60d": -49.47258571,
+                    "percent_change_90d": -49.47258571,
+                    "market_cap": null,
+                    "market_cap_dominance": 0,
+                    "fully_diluted_market_cap": 9248.63,
+                    "tvl": null,
+                    "last_updated": "2026-12-02T14:19:02.000Z"
+                  }
+                }
+              },
+              {
+                "tags": [],
+                "id": 31469,
+                "name": "Boost Trump Campaign",
+                "symbol": "BTC",
+                "slug": "boost-trump-campaign",
+                "is_active": 0,
+                "infinite_supply": false,
+                "is_fiat": 0,
+                "circulating_supply": 0,
+                "total_supply": 420690000000,
+                "max_supply": 420690000000,
+                "date_added": "2024-05-27T11:52:59.000Z",
+                "num_market_pairs": 3,
+                "cmc_rank": null,
+                "last_updated": "2025-12-17T07:43:00.000Z",
+                "tvl_ratio": null,
+                "platform": {
+                  "id": 1027,
+                  "slug": "ethereum",
+                  "name": "Ethereum",
+                  "symbol": "ETH",
+                  "token_address": "0x300e0d87f8c95d90cfe4b809baa3a6c90e83b850"
+                },
+                "self_reported_circulating_supply": 420690000000,
+                "self_reported_market_cap": 0,
+                "minted_market_cap": 19000.55,
+                "quote": {
+                  "USD": {
+                    "price": null,
+                    "volume_24h": 0,
+                    "volume_change_24h": 0,
+                    "cex_volume_24h": 0,
+                    "dex_volume_24h": 0,
+                    "percent_change_1h": 0,
+                    "percent_change_24h": 0,
+                    "percent_change_7d": 0,
+                    "percent_change_30d": 0,
+                    "percent_change_60d": 0,
+                    "percent_change_90d": 0,
+                    "market_cap": null,
+                    "market_cap_dominance": 0,
+                    "fully_diluted_market_cap": 19000.55,
+                    "tvl": null,
+                    "last_updated": "2026-12-02T14:19:02.000Z"
+                  }
+                }
+              }
+            ]
+          },
+          "status": {
+            "timestamp": "2026-12-02T14:20:20.422Z",
+            "error_code": 0,
+            "error_message": null,
+            "elapsed": 3,
+            "credit_count": 0,
+            "notice": null
+          }
+        }
+      }
+    },
+    {
+      "request": {
+        "method": "GET",
+        "url": "https://pro-api.coinmarketcap.com/v1/cryptocurrency/info?symbol=BTC",
+        "headers": {
+          "Accept": "application/json",
+          "X-CMC_PRO_API_KEY": "[REDACTED]"
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "data": {
+            "BTC": {
+              "id": 1,
+              "name": "Bitcoin",
+              "symbol": "BTC",
+              "category": "coin",
+              "description": "Bitcoin (BTC) is a cryptocurrency launched in 2010. Users are able to generate BTC through the process of mining. Bitcoin has a current supply of 20,119,925. The last known price of Bitcoin is 59,399.61903267 USD and is down -1.66 over the last 24 hours. It is currently trading on 12803 active market(s) with $25,929,027,233.14 traded over the last 24 hours. More information can be found at https://bitcoin.org/.",
+              "slug": "bitcoin",
+              "logo": "https://s2.coinmarketcap.com/static/img/coins/64x64/1.png",
+              "subreddit": "bitcoin",
+              "notice": "",
+              "tags": [
+                "mineable",
+                "pow",
+                "sha-256",
+                "store-of-value",
+                "state-channel",
+                "coinbase-ventures-portfolio",
+                "three-arrows-capital-portfolio",
+                "polychain-capital-portfolio",
+                "binance-labs-portfolio",
+                "blockchain-capital-portfolio",
+                "boostvc-portfolio",
+                "cms-holdings-portfolio",
+                "dcg-portfolio",
+                "dragonfly-capital-portfolio",
+                "electric-capital-portfolio",
+                "fabric-ventures-portfolio",
+                "framework-ventures-portfolio",
+                "galaxy-digital-portfolio",
+                "huobi-capital-portfolio",
+                "alameda-research-portfolio",
+                "a16z-portfolio",
+                "1confirmation-portfolio",
+                "winklevoss-capital-portfolio",
+                "usv-portfolio",
+                "placeholder-ventures-portfolio",
+                "pantera-capital-portfolio",
+                "multicoin-capital-portfolio",
+                "paradigm-portfolio",
+                "bitcoin-ecosystem",
+                "layer-1",
+                "ftx-bankruptcy-estate",
+                "2017-2018-alt-season",
+                "us-strategic-crypto-reserve",
+                "binance-ecosystem",
+                "binance-listing",
+                "sec-cftc-token-taxonomy",
+                "sec-cftc-digital-commodities"
+              ],
+              "tag-names": [
+                "Mineable",
+                "PoW",
+                "SHA-256",
+                "Store Of Value",
+                "State Channel",
+                "Coinbase Ventures Portfolio",
+                "Three Arrows Capital Portfolio",
+                "Polychain Capital Portfolio",
+                "YZi Labs Portfolio",
+                "Blockchain Capital Portfolio",
+                "BoostVC Portfolio",
+                "CMS Holdings Portfolio",
+                "DCG Portfolio",
+                "DragonFly Capital Portfolio",
+                "Electric Capital Portfolio",
+                "Fabric Ventures Portfolio",
+                "Framework Ventures Portfolio",
+                "Galaxy Digital Portfolio",
+                "Huobi Capital Portfolio",
+                "Alameda Research Portfolio",
+                "a16z Portfolio",
+                "1Confirmation Portfolio",
+                "Winklevoss Capital Portfolio",
+                "USV Portfolio",
+                "Placeholder Ventures Portfolio",
+                "Pantera Capital Portfolio",
+                "Multicoin Capital Portfolio",
+                "Paradigm Portfolio",
+                "Bitcoin Ecosystem",
+                "Layer 1",
+                "FTX Bankruptcy Estate ",
+                "2017/18 Alt season",
+                "US Strategic Crypto Reserve",
+                "Binance Ecosystem",
+                "Binance Listing",
+                "SEC/CFTC Token Taxonomy",
+                "SEC/CFTC Digital Commodities"
+              ],
+              "tag-groups": [
+                "OTHERS",
+                "ALGORITHM",
+                "ALGORITHM",
+                "CATEGORY",
+                "CATEGORY",
+                "CATEGORY",
+                "CATEGORY",
+                "CATEGORY",
+                "CATEGORY",
+                "CATEGORY",
+                "CATEGORY",
+                "CATEGORY",
+                "CATEGORY",
+                "CATEGORY",
+                "CATEGORY",
+                "CATEGORY",
+                "CATEGORY",
+                "CATEGORY",
+                "CATEGORY",
+                "CATEGORY",
+                "CATEGORY",
+                "CATEGORY",
+                "CATEGORY",
+                "CATEGORY",
+                "CATEGORY",
+                "CATEGORY",
+                "CATEGORY",
+                "CATEGORY",
+                "PLATFORM",
+                "CATEGORY",
+                "CATEGORY",
+                "CATEGORY",
+                "CATEGORY",
+                "CATEGORY",
+                "CATEGORY",
+                "CATEGORY",
+                "CATEGORY"
+              ],
+              "urls": {
+                "website": [
+                  "https://bitcoin.org/"
+                ],
+                "twitter": [],
+                "message_board": [
+                  "https://bitcointalk.org"
+                ],
+                "chat": [],
+                "facebook": [],
+                "explorer": [
+                  "https://blockchain.info/",
+                  "https://live.blockcypher.com/btc/",
+                  "https://blockchair.com/bitcoin",
+                  "https://explorer.viabtc.com/btc",
+                  "https://www.okx.com/web3/explorer/btc"
+                ],
+                "reddit": [
+                  "https://reddit.com/r/bitcoin"
+                ],
+                "technical_doc": [
+                  "https://bitcoin.org/bitcoin.pdf"
+                ],
+                "source_code": [
+                  "https://github.com/bitcoin/bitcoin"
+                ],
+                "announcement": []
+              },
+              "platform": {
+                "id": "1",
+                "name": "Bitcoin",
+                "symbol": "BTC",
+                "slug": "bitcoin"
+              },
+              "date_added": "2010-07-13T00:00:00.000Z",
+              "twitter_username": "",
+              "is_hidden": 0,
+              "date_launched": "2010-07-13T00:00:00.000Z",
+              "contract_address": [],
+              "infinite_supply": false
+            }
+          },
+          "status": {
+            "timestamp": "2026-12-02T14:20:21.199Z",
+            "error_code": 0,
+            "error_message": null,
+            "elapsed": 5,
+            "credit_count": 1,
+            "notice": null
+          }
+        }
+      }
+    },
+    {
+      "request": {
+        "method": "GET",
+        "url": "https://pro-api.coinmarketcap.com/v2/cryptocurrency/quotes/latest?convert=USD&symbol=ETH",
+        "headers": {
+          "Accept": "application/json",
+          "X-CMC_PRO_API_KEY": "[REDACTED]"
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "data": {
+            "ETH": [
+              {
+                "tags": [
+                  {
+                    "slug": "pos",
+                    "name": "PoS",
+                    "category": "ALGORITHM"
+                  },
+                  {
+                    "slug": "smart-contracts",
+                    "name": "Smart Contracts",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "ethereum-ecosystem",
+                    "name": "Ethereum Ecosystem",
+                    "category": "PLATFORM"
+                  },
+                  {
+                    "slug": "coinbase-ventures-portfolio",
+                    "name": "Coinbase Ventures Portfolio",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "three-arrows-capital-portfolio",
+                    "name": "Three Arrows Capital Portfolio",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "polychain-capital-portfolio",
+                    "name": "Polychain Capital Portfolio",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "binance-labs-portfolio",
+                    "name": "YZi Labs Portfolio",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "blockchain-capital-portfolio",
+                    "name": "Blockchain Capital Portfolio",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "boostvc-portfolio",
+                    "name": "BoostVC Portfolio",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "cms-holdings-portfolio",
+                    "name": "CMS Holdings Portfolio",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "dcg-portfolio",
+                    "name": "DCG Portfolio",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "dragonfly-capital-portfolio",
+                    "name": "DragonFly Capital Portfolio",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "electric-capital-portfolio",
+                    "name": "Electric Capital Portfolio",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "fabric-ventures-portfolio",
+                    "name": "Fabric Ventures Portfolio",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "framework-ventures-portfolio",
+                    "name": "Framework Ventures Portfolio",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "hashkey-capital-portfolio",
+                    "name": "Hashkey Capital Portfolio",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "kenetic-capital-portfolio",
+                    "name": "Kenetic Capital Portfolio",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "huobi-capital-portfolio",
+                    "name": "Huobi Capital Portfolio",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "alameda-research-portfolio",
+                    "name": "Alameda Research Portfolio",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "a16z-portfolio",
+                    "name": "a16z Portfolio",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "1confirmation-portfolio",
+                    "name": "1Confirmation Portfolio",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "winklevoss-capital-portfolio",
+                    "name": "Winklevoss Capital Portfolio",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "usv-portfolio",
+                    "name": "USV Portfolio",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "placeholder-ventures-portfolio",
+                    "name": "Placeholder Ventures Portfolio",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "pantera-capital-portfolio",
+                    "name": "Pantera Capital Portfolio",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "multicoin-capital-portfolio",
+                    "name": "Multicoin Capital Portfolio",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "paradigm-portfolio",
+                    "name": "Paradigm Portfolio",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "ethereum-pow-ecosystem",
+                    "name": "Ethereum PoW Ecosystem",
+                    "category": "PLATFORM"
+                  },
+                  {
+                    "slug": "layer-1",
+                    "name": "Layer 1",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "ftx-bankruptcy-estate",
+                    "name": "FTX Bankruptcy Estate ",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "sora-ecosystem",
+                    "name": "Sora Ecosystem",
+                    "category": "PLATFORM"
+                  },
+                  {
+                    "slug": "rsk-rbtc-ecosystem",
+                    "name": "RSK RBTC Ecosystem",
+                    "category": "PLATFORM"
+                  },
+                  {
+                    "slug": "world-liberty-financial-portfolio",
+                    "name": "World Liberty Financial Portfolio",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "us-strategic-crypto-reserve",
+                    "name": "US Strategic Crypto Reserve",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "binance-ecosystem",
+                    "name": "Binance Ecosystem",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "binance-listing",
+                    "name": "Binance Listing",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "abstract-chain-ecosystem",
+                    "name": "Abstract Chain Ecosystem",
+                    "category": "PLATFORM"
+                  },
+                  {
+                    "slug": "unichain-ecosystem",
+                    "name": "Unichain Ecosystem",
+                    "category": "PLATFORM"
+                  },
+                  {
+                    "slug": "soneium-ecosystem",
+                    "name": "Soneium Ecosystem",
+                    "category": "PLATFORM"
+                  },
+                  {
+                    "slug": "sophon-ecosystem",
+                    "name": "Sophon Ecosystem",
+                    "category": "PLATFORM"
+                  },
+                  {
+                    "slug": "sec-cftc-token-taxonomy",
+                    "name": "SEC/CFTC Token Taxonomy",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "sec-cftc-digital-commodities",
+                    "name": "SEC/CFTC Digital Commodities",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "anubis-ecosystem",
+                    "name": "Anubis Ecosystem",
+                    "category": "PLATFORM"
+                  },
+                  {
+                    "slug": "robinhood-ecosystem",
+                    "name": "Robinhood Ecosystem",
+                    "category": "CATEGORY"
+                  }
+                ],
+                "id": 1027,
+                "name": "Ethereum",
+                "symbol": "ETH",
+                "slug": "ethereum",
+                "is_active": 1,
+                "infinite_supply": true,
+                "is_fiat": 0,
+                "circulating_supply": 122271469.78186399,
+                "total_supply": 122271469.78186399,
+                "max_supply": null,
+                "date_added": "2015-08-07T00:00:00.000Z",
+                "num_market_pairs": 14505,
+                "cmc_rank": 2,
+                "last_updated": "2026-12-02T14:20:03.288Z",
+                "tvl_ratio": null,
+                "platform": null,
+                "self_reported_circulating_supply": null,
+                "self_reported_market_cap": null,
+                "minted_market_cap": 203163785522.7,
+                "quote": {
+                  "USD": {
+                    "price": 1661.5796463815095,
+                    "volume_24h": 8848644339.760487,
+                    "volume_change_24h": -28.013145365452,
+                    "cex_volume_24h": 8702634944.010141,
+                    "dex_volume_24h": 146009395.75034055,
+                    "percent_change_1h": -1.195371247963,
+                    "percent_change_24h": -2.048783074117,
+                    "percent_change_7d": 1.615479093216,
+                    "percent_change_30d": -27.374889182885,
+                    "percent_change_60d": -37.989953435225,
+                    "percent_change_90d": -31.874112330645,
+                    "market_cap": 203163785522.697,
+                    "market_cap_dominance": 9.9358,
+                    "fully_diluted_market_cap": 203163785522.7,
+                    "tvl": null,
+                    "last_updated": "2026-12-02T14:19:02.000Z"
+                  }
+                }
+              },
+              {
+                "tags": [
+                  {
+                    "slug": "defi",
+                    "name": "DeFi",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "near-protocol-ecosystem",
+                    "name": "Near Protocol Ecosystem",
+                    "category": "PLATFORM"
+                  },
+                  {
+                    "slug": "rehypothecated-crypto",
+                    "name": "Rehypothecated Crypto",
+                    "category": "CATEGORY"
+                  }
+                ],
+                "id": 39555,
+                "name": "Bridged ETH (NEAR Intents)",
+                "symbol": "ETH",
+                "slug": "bridged-eth-near-intents",
+                "is_active": 1,
+                "infinite_supply": false,
+                "is_fiat": 0,
+                "circulating_supply": 0,
+                "total_supply": 0,
+                "max_supply": 620,
+                "date_added": "2026-02-09T14:51:15.000Z",
+                "num_market_pairs": 12,
+                "cmc_rank": 7771,
+                "last_updated": "2026-12-02T14:20:03.035Z",
+                "tvl_ratio": null,
+                "platform": {
+                  "id": 6535,
+                  "slug": "near-protocol",
+                  "name": "Near",
+                  "symbol": "NEAR",
+                  "token_address": "eth.omft.near"
+                },
+                "self_reported_circulating_supply": null,
+                "self_reported_market_cap": null,
+                "minted_market_cap": 0,
+                "quote": {
+                  "USD": {
+                    "price": 1663.0805539326743,
+                    "volume_24h": 0,
+                    "volume_change_24h": 0,
+                    "cex_volume_24h": 0,
+                    "dex_volume_24h": 0,
+                    "percent_change_1h": -1.101692347059,
+                    "percent_change_24h": 2.238655866291,
+                    "percent_change_7d": 0.723463517779,
+                    "percent_change_30d": -27.181457200916,
+                    "percent_change_60d": -37.929289838044,
+                    "percent_change_90d": -31.506597627151,
+                    "market_cap": 0,
+                    "market_cap_dominance": 0,
+                    "fully_diluted_market_cap": 1031109.94,
+                    "tvl": null,
+                    "last_updated": "2026-12-02T14:19:02.000Z"
+                  }
+                }
+              },
+              {
+                "tags": [
+                  {
+                    "slug": "memes",
+                    "name": "Memes",
+                    "category": "INDUSTRY"
+                  }
+                ],
+                "id": 29991,
+                "name": "The Infinite Garden",
+                "symbol": "ETH",
+                "slug": "the-infinite-garden",
+                "is_active": 0,
+                "infinite_supply": false,
+                "is_fiat": 0,
+                "circulating_supply": 0,
+                "total_supply": 10000000,
+                "max_supply": 10000000,
+                "date_added": "2024-03-20T07:20:55.000Z",
+                "num_market_pairs": 3,
+                "cmc_rank": null,
+                "last_updated": "2025-09-02T12:48:00.000Z",
+                "tvl_ratio": null,
+                "platform": {
+                  "id": 1027,
+                  "slug": "ethereum",
+                  "name": "Ethereum",
+                  "symbol": "ETH",
+                  "token_address": "0x5e21d1ee5cf0077b314c381720273ae82378d613"
+                },
+                "self_reported_circulating_supply": 10000000,
+                "self_reported_market_cap": 0,
+                "minted_market_cap": 0,
+                "quote": {
+                  "USD": {
+                    "price": null,
+                    "volume_24h": 0,
+                    "volume_change_24h": 0,
+                    "cex_volume_24h": 0,
+                    "dex_volume_24h": 0,
+                    "percent_change_1h": 0,
+                    "percent_change_24h": 0,
+                    "percent_change_7d": 3.79042719,
+                    "percent_change_30d": 10.21047519,
+                    "percent_change_60d": 43.02046306,
+                    "percent_change_90d": -8.16493915,
+                    "market_cap": null,
+                    "market_cap_dominance": 0,
+                    "fully_diluted_market_cap": 48976.35,
+                    "tvl": null,
+                    "last_updated": "2026-12-02T14:19:02.000Z"
+                  }
+                }
+              },
+              {
+                "tags": [],
+                "id": 33661,
+                "name": "THE TICKER IS",
+                "symbol": "ETH",
+                "slug": "the-ticker-is",
+                "is_active": 0,
+                "infinite_supply": false,
+                "is_fiat": 0,
+                "circulating_supply": 0,
+                "total_supply": 100000000000,
+                "max_supply": 100000000000,
+                "date_added": "2024-10-28T05:06:52.000Z",
+                "num_market_pairs": 1,
+                "cmc_rank": null,
+                "last_updated": "2025-04-06T01:30:00.000Z",
+                "tvl_ratio": null,
+                "platform": {
+                  "id": 1027,
+                  "slug": "ethereum",
+                  "name": "Ethereum",
+                  "symbol": "ETH",
+                  "token_address": "0xC94729d93cB660BB346ce0084393015F99810919"
+                },
+                "self_reported_circulating_supply": 100000000000,
+                "self_reported_market_cap": 0,
+                "minted_market_cap": 0,
+                "quote": {
+                  "USD": {
+                    "price": null,
+                    "volume_24h": 0,
+                    "volume_change_24h": 0,
+                    "cex_volume_24h": 0,
+                    "dex_volume_24h": 0,
+                    "percent_change_1h": 0,
+                    "percent_change_24h": 0,
+                    "percent_change_7d": -10.03240807,
+                    "percent_change_30d": -35.68818306,
+                    "percent_change_60d": -50.45315372,
+                    "percent_change_90d": -70.87066511,
+                    "market_cap": null,
+                    "market_cap_dominance": 0,
+                    "fully_diluted_market_cap": 5484.76,
+                    "tvl": null,
+                    "last_updated": "2026-12-02T14:19:02.000Z"
+                  }
+                }
+              },
+              {
+                "tags": [
+                  {
+                    "slug": "memes",
+                    "name": "Memes",
+                    "category": "INDUSTRY"
+                  }
+                ],
+                "id": 37697,
+                "name": "VitalikTrumpXiMuskPepeShrekMarioPacRoseETH9999Inu",
+                "symbol": "ETH",
+                "slug": "vitaliktrumpximuskpepeshrekmariopacroseeth9999inu",
+                "is_active": 0,
+                "infinite_supply": false,
+                "is_fiat": 0,
+                "circulating_supply": 0,
+                "total_supply": 1000000000000000,
+                "max_supply": 1000000000000000,
+                "date_added": "2025-08-11T07:26:41.000Z",
+                "num_market_pairs": 1,
+                "cmc_rank": null,
+                "last_updated": "2026-07-19T18:53:00.000Z",
+                "tvl_ratio": null,
+                "platform": {
+                  "id": 1027,
+                  "slug": "ethereum",
+                  "name": "Ethereum",
+                  "symbol": "ETH",
+                  "token_address": "0x9995de128a10c537695e45d8df40246bb1588eee"
+                },
+                "self_reported_circulating_supply": 1000000000000000,
+                "self_reported_market_cap": 0,
+                "minted_market_cap": 3925.3,
+                "quote": {
+                  "USD": {
+                    "price": null,
+                    "volume_24h": 0,
+                    "volume_change_24h": 0,
+                    "cex_volume_24h": 0,
+                    "dex_volume_24h": 0,
+                    "percent_change_1h": 0,
+                    "percent_change_24h": 0,
+                    "percent_change_7d": 2.83149614,
+                    "percent_change_30d": -47.26491889,
+                    "percent_change_60d": -47.26491889,
+                    "percent_change_90d": -47.26491889,
+                    "market_cap": null,
+                    "market_cap_dominance": 0,
+                    "fully_diluted_market_cap": 3925.3,
+                    "tvl": null,
+                    "last_updated": "2026-12-02T14:19:02.000Z"
+                  }
+                }
+              },
+              {
+                "tags": [
+                  {
+                    "slug": "memes",
+                    "name": "Memes",
+                    "category": "INDUSTRY"
+                  }
+                ],
+                "id": 37402,
+                "name": "Shrek2HulkSimbaAnusHannahMontanInu",
+                "symbol": "ETH",
+                "slug": "shrek2hulksimbaanushannahmontaninu",
+                "is_active": 0,
+                "infinite_supply": false,
+                "is_fiat": 0,
+                "circulating_supply": 799935318,
+                "total_supply": 900000000,
+                "max_supply": 1000000000,
+                "date_added": "2025-07-17T14:21:37.000Z",
+                "num_market_pairs": 1,
+                "cmc_rank": null,
+                "last_updated": "2026-04-10T09:13:00.000Z",
+                "tvl_ratio": null,
+                "platform": {
+                  "id": 1027,
+                  "slug": "ethereum",
+                  "name": "Ethereum",
+                  "symbol": "ETH",
+                  "token_address": "0x666E3ED8a1995b2F1972b0187983E75b0c8978aB"
+                },
+                "self_reported_circulating_supply": 900000000,
+                "self_reported_market_cap": 0,
+                "minted_market_cap": 7212.23,
+                "quote": {
+                  "USD": {
+                    "price": null,
+                    "volume_24h": 0,
+                    "volume_change_24h": 0,
+                    "cex_volume_24h": 0,
+                    "dex_volume_24h": 0,
+                    "percent_change_1h": 0,
+                    "percent_change_24h": 0,
+                    "percent_change_7d": -2.9408142,
+                    "percent_change_30d": -6.94013122,
+                    "percent_change_60d": -0.89214095,
+                    "percent_change_90d": -49.93469083,
+                    "market_cap": null,
+                    "market_cap_dominance": 0,
+                    "fully_diluted_market_cap": 8013.59,
+                    "tvl": null,
+                    "last_updated": "2026-12-02T14:19:02.000Z"
+                  }
+                }
+              }
+            ]
+          },
+          "status": {
+            "timestamp": "2026-12-02T14:20:21.664Z",
+            "error_code": 0,
+            "error_message": null,
+            "elapsed": 4,
+            "credit_count": 1,
+            "notice": null
+          }
+        }
+      }
+    },
+    {
+      "request": {
+        "method": "GET",
+        "url": "https://pro-api.coinmarketcap.com/v1/cryptocurrency/info?symbol=ETH",
+        "headers": {
+          "Accept": "application/json",
+          "X-CMC_PRO_API_KEY": "[REDACTED]"
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "data": {
+            "ETH": {
+              "id": 1027,
+              "name": "Ethereum",
+              "symbol": "ETH",
+              "category": "coin",
+              "description": "Ethereum (ETH) is a cryptocurrency . Ethereum has a current supply of 122,271,469.78186398. The last known price of Ethereum is 1,663.92050645 USD and is down -1.84 over the last 24 hours. It is currently trading on 14505 active market(s) with $8,853,205,604.54 traded over the last 24 hours. More information can be found at https://www.ethereum.org/.",
+              "slug": "ethereum",
+              "logo": "https://s2.coinmarketcap.com/static/img/coins/64x64/1027.png",
+              "subreddit": "ethereum",
+              "notice": "",
+              "tags": [
+                "pos",
+                "smart-contracts",
+                "ethereum-ecosystem",
+                "coinbase-ventures-portfolio",
+                "three-arrows-capital-portfolio",
+                "polychain-capital-portfolio",
+                "binance-labs-portfolio",
+                "blockchain-capital-portfolio",
+                "boostvc-portfolio",
+                "cms-holdings-portfolio",
+                "dcg-portfolio",
+                "dragonfly-capital-portfolio",
+                "electric-capital-portfolio",
+                "fabric-ventures-portfolio",
+                "framework-ventures-portfolio",
+                "hashkey-capital-portfolio",
+                "kenetic-capital-portfolio",
+                "huobi-capital-portfolio",
+                "alameda-research-portfolio",
+                "a16z-portfolio",
+                "1confirmation-portfolio",
+                "winklevoss-capital-portfolio",
+                "usv-portfolio",
+                "placeholder-ventures-portfolio",
+                "pantera-capital-portfolio",
+                "multicoin-capital-portfolio",
+                "paradigm-portfolio",
+                "ethereum-pow-ecosystem",
+                "layer-1",
+                "ftx-bankruptcy-estate",
+                "sora-ecosystem",
+                "rsk-rbtc-ecosystem",
+                "world-liberty-financial-portfolio",
+                "us-strategic-crypto-reserve",
+                "binance-ecosystem",
+                "binance-listing",
+                "abstract-chain-ecosystem",
+                "unichain-ecosystem",
+                "soneium-ecosystem",
+                "sophon-ecosystem",
+                "sec-cftc-token-taxonomy",
+                "sec-cftc-digital-commodities",
+                "anubis-ecosystem",
+                "robinhood-ecosystem"
+              ],
+              "tag-names": [
+                "PoS",
+                "Smart Contracts",
+                "Ethereum Ecosystem",
+                "Coinbase Ventures Portfolio",
+                "Three Arrows Capital Portfolio",
+                "Polychain Capital Portfolio",
+                "YZi Labs Portfolio",
+                "Blockchain Capital Portfolio",
+                "BoostVC Portfolio",
+                "CMS Holdings Portfolio",
+                "DCG Portfolio",
+                "DragonFly Capital Portfolio",
+                "Electric Capital Portfolio",
+                "Fabric Ventures Portfolio",
+                "Framework Ventures Portfolio",
+                "Hashkey Capital Portfolio",
+                "Kenetic Capital Portfolio",
+                "Huobi Capital Portfolio",
+                "Alameda Research Portfolio",
+                "a16z Portfolio",
+                "1Confirmation Portfolio",
+                "Winklevoss Capital Portfolio",
+                "USV Portfolio",
+                "Placeholder Ventures Portfolio",
+                "Pantera Capital Portfolio",
+                "Multicoin Capital Portfolio",
+                "Paradigm Portfolio",
+                "Ethereum PoW Ecosystem",
+                "Layer 1",
+                "FTX Bankruptcy Estate ",
+                "Sora Ecosystem",
+                "RSK RBTC Ecosystem",
+                "World Liberty Financial Portfolio",
+                "US Strategic Crypto Reserve",
+                "Binance Ecosystem",
+                "Binance Listing",
+                "Abstract Chain Ecosystem",
+                "Unichain Ecosystem",
+                "Soneium Ecosystem",
+                "Sophon Ecosystem",
+                "SEC/CFTC Token Taxonomy",
+                "SEC/CFTC Digital Commodities",
+                "Anubis Ecosystem",
+                "Robinhood Ecosystem"
+              ],
+              "tag-groups": [
+                "ALGORITHM",
+                "CATEGORY",
+                "PLATFORM",
+                "CATEGORY",
+                "CATEGORY",
+                "CATEGORY",
+                "CATEGORY",
+                "CATEGORY",
+                "CATEGORY",
+                "CATEGORY",
+                "CATEGORY",
+                "CATEGORY",
+                "CATEGORY",
+                "CATEGORY",
+                "CATEGORY",
+                "CATEGORY",
+                "CATEGORY",
+                "CATEGORY",
+                "CATEGORY",
+                "CATEGORY",
+                "CATEGORY",
+                "CATEGORY",
+                "CATEGORY",
+                "CATEGORY",
+                "CATEGORY",
+                "CATEGORY",
+                "CATEGORY",
+                "PLATFORM",
+                "CATEGORY",
+                "CATEGORY",
+                "PLATFORM",
+                "PLATFORM",
+                "CATEGORY",
+                "CATEGORY",
+                "CATEGORY",
+                "CATEGORY",
+                "PLATFORM",
+                "PLATFORM",
+                "PLATFORM",
+                "PLATFORM",
+                "CATEGORY",
+                "CATEGORY",
+                "PLATFORM",
+                "CATEGORY"
+              ],
+              "urls": {
+                "website": [
+                  "https://www.ethereum.org/",
+                  "https://en.wikipedia.org/wiki/Ethereum"
+                ],
+                "twitter": [
+                  "https://twitter.com/ethereum"
+                ],
+                "message_board": [
+                  "https://forum.ethereum.org/",
+                  "https://ethresear.ch/"
+                ],
+                "chat": [
+                  "https://gitter.im/orgs/ethereum/rooms"
+                ],
+                "facebook": [],
+                "explorer": [
+                  "https://etherscan.io/",
+                  "https://solscan.io/token/2FPyTwcZLUg1MDrwsyoP4D6s1tM7hAkHYRjkNb5w6Pxk",
+                  "https://bscscan.com/token/0x2170ed0880ac9a755fd29b2688956bd959f933f8",
+                  "https://www.okx.com/web3/explorer/eth"
+                ],
+                "reddit": [
+                  "https://reddit.com/r/ethereum"
+                ],
+                "technical_doc": [
+                  "https://ethereum.org/en/whitepaper/"
+                ],
+                "source_code": [
+                  "https://github.com/ethereum/go-ethereum"
+                ],
+                "announcement": [
+                  "https://bitcointalk.org/index.php?topic=428589.0"
+                ]
+              },
+              "platform": {
+                "id": "1027",
+                "name": "Ethereum",
+                "symbol": "ETH",
+                "slug": "ethereum",
+                "token_address": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+              },
+              "date_added": "2015-08-07T00:00:00.000Z",
+              "twitter_username": "ethereum",
+              "is_hidden": 0,
+              "contract_address": [
+                {
+                  "contract_address": "0x2170ed0880ac9a755fd29b2688956bd959f933f8",
+                  "platform": {
+                    "name": "BNB Smart Chain (BEP20)",
+                    "coin": {
+                      "id": "1839",
+                      "name": "BNB",
+                      "symbol": "BNB",
+                      "slug": "bnb"
+                    }
+                  }
+                },
+                {
+                  "contract_address": "0x64ff637fb478863b7468bc97d30a5bf3a428a1fd",
+                  "platform": {
+                    "name": "HECO",
+                    "coin": {
+                      "id": "2502",
+                      "name": "Huobi Token",
+                      "symbol": "HT",
+                      "slug": "htx-token"
+                    }
+                  }
+                },
+                {
+                  "contract_address": "0xf20d962a6c8f70c731bd838a3a388d7d48fa6e15",
+                  "platform": {
+                    "name": "Avalanche C-Chain",
+                    "coin": {
+                      "id": "5805",
+                      "name": "Avalanche",
+                      "symbol": "AVAX",
+                      "slug": "avalanche"
+                    }
+                  }
+                },
+                {
+                  "contract_address": "0x2eaa73bd0db20c64f53febea7b5f5e5bccc7fb8b",
+                  "platform": {
+                    "name": "Viction",
+                    "coin": {
+                      "id": "2570",
+                      "name": "Viction",
+                      "symbol": "VIC",
+                      "slug": "viction"
+                    }
+                  }
+                },
+                {
+                  "contract_address": "0x0200070000000000000000000000000000000000000000000000000000000000",
+                  "platform": {
+                    "name": "Sora",
+                    "coin": {
+                      "id": "5802",
+                      "name": "SORA",
+                      "symbol": "XOR",
+                      "slug": "sora"
+                    }
+                  }
+                },
+                {
+                  "contract_address": "0x1D931Bf8656d795E50eF6D639562C5bD8Ac2B78f",
+                  "platform": {
+                    "name": "RSK RBTC",
+                    "coin": {
+                      "id": "3626",
+                      "name": "Bitcoin on Rootstock",
+                      "symbol": "rBTC",
+                      "slug": "rsk-smart-bitcoin"
+                    }
+                  }
+                },
+                {
+                  "contract_address": "0x85219708c49aa701871ad330a94ea0f41dff24ca",
+                  "platform": {
+                    "name": "Velas",
+                    "coin": {
+                      "id": "4747",
+                      "name": "Velas",
+                      "symbol": "VLX",
+                      "slug": "velas"
+                    }
+                  }
+                },
+                {
+                  "contract_address": "0x34d21b1e550d73cee41151c77f3c73359527a396",
+                  "platform": {
+                    "name": "KAIA",
+                    "coin": {
+                      "id": "32880",
+                      "name": "Kaia",
+                      "symbol": "KAIA",
+                      "slug": "kaia"
+                    }
+                  }
+                },
+                {
+                  "contract_address": "aurora",
+                  "platform": {
+                    "name": "Near",
+                    "coin": {
+                      "id": "6535",
+                      "name": "NEAR Protocol",
+                      "symbol": "NEAR",
+                      "slug": "near-protocol"
+                    }
+                  }
+                },
+                {
+                  "contract_address": "KT19at7rQUvyjxnZ2fBv7D9zc8rkyG7gAoU8",
+                  "platform": {
+                    "name": "Tezos",
+                    "coin": {
+                      "id": "2011",
+                      "name": "Tezos",
+                      "symbol": "XTZ",
+                      "slug": "tezos"
+                    }
+                  }
+                },
+                {
+                  "contract_address": "0x34a9c05b638020a07bb153bf624c8763bf8b4a86",
+                  "platform": {
+                    "name": "EthereumPoW",
+                    "coin": {
+                      "id": "21296",
+                      "name": "EthereumPoW",
+                      "symbol": "ETHW",
+                      "slug": "ethereum-pow"
+                    }
+                  }
+                },
+                {
+                  "contract_address": "0x49d36570d4e46f48e99674bd3fcc84644ddd6b96f7c741b1562b82f9e004dc7",
+                  "platform": {
+                    "name": "Starknet",
+                    "coin": {
+                      "id": "22691",
+                      "name": "Starknet",
+                      "symbol": "STRK",
+                      "slug": "starknet-token"
+                    }
+                  }
+                },
+                {
+                  "contract_address": "ibc/EA1D43981D5C9A1C4AAEA9C23BB1D4FA126BA9BC7020A25E0AE4AA841EA25DC5",
+                  "platform": {
+                    "name": "Osmosis",
+                    "coin": {
+                      "id": "12220",
+                      "name": "Osmosis",
+                      "symbol": "OSMO",
+                      "slug": "osmosis"
+                    }
+                  }
+                },
+                {
+                  "contract_address": "0x000000000000000000000000000000000000800A",
+                  "platform": {
+                    "name": "zkSync Era",
+                    "coin": {
+                      "id": "24091",
+                      "name": "ZKsync",
+                      "symbol": "ZK",
+                      "slug": "zksync"
+                    }
+                  }
+                },
+                {
+                  "contract_address": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+                  "platform": {
+                    "name": "Arbitrum",
+                    "coin": {
+                      "id": "11841",
+                      "name": "Arbitrum",
+                      "symbol": "ARB",
+                      "slug": "arbitrum"
+                    }
+                  }
+                },
+                {
+                  "contract_address": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+                  "platform": {
+                    "name": "Ethereum",
+                    "coin": {
+                      "id": "1027",
+                      "name": "Ethereum",
+                      "symbol": "ETH",
+                      "slug": "ethereum"
+                    }
+                  }
+                },
+                {
+                  "contract_address": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+                  "platform": {
+                    "name": "Base",
+                    "coin": {
+                      "id": "27716",
+                      "name": "Base",
+                      "symbol": "-",
+                      "slug": "base"
+                    }
+                  }
+                },
+                {
+                  "contract_address": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+                  "platform": {
+                    "name": "Linea",
+                    "coin": {
+                      "id": "27657",
+                      "name": "Linea",
+                      "symbol": "LINEA",
+                      "slug": "linea"
+                    }
+                  }
+                },
+                {
+                  "contract_address": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+                  "platform": {
+                    "name": "Optimism",
+                    "coin": {
+                      "id": "11840",
+                      "name": "Optimism",
+                      "symbol": "OP",
+                      "slug": "optimism-ethereum"
+                    }
+                  }
+                },
+                {
+                  "contract_address": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+                  "platform": {
+                    "name": "Blast",
+                    "coin": {
+                      "id": "28480",
+                      "name": "Blast",
+                      "symbol": "BLAST",
+                      "slug": "blast"
+                    }
+                  }
+                },
+                {
+                  "contract_address": "0x72af9f169b619d85a47dfa8fefbcd39de55c567d",
+                  "platform": {
+                    "name": "Sophon",
+                    "coin": {
+                      "id": "32087",
+                      "name": "Sophon",
+                      "symbol": "SOPH",
+                      "slug": "sophon"
+                    }
+                  }
+                },
+                {
+                  "contract_address": "0xf8f8b6283d7fa5b672b530cbb84fcccb4ff8dc40f8176ef4544ddb1f1952ad07",
+                  "platform": {
+                    "name": "Fuel Network",
+                    "coin": {
+                      "id": "24087",
+                      "name": "Fuel Network",
+                      "symbol": "FUEL",
+                      "slug": "fuel-network"
+                    }
+                  }
+                },
+                {
+                  "contract_address": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+                  "platform": {
+                    "name": "Scroll",
+                    "coin": {
+                      "id": "26998",
+                      "name": "Scroll",
+                      "symbol": "SCR",
+                      "slug": "scroll"
+                    }
+                  }
+                },
+                {
+                  "contract_address": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+                  "platform": {
+                    "name": "Unichain",
+                    "coin": {
+                      "id": "7083",
+                      "name": "Uniswap",
+                      "symbol": "UNI",
+                      "slug": "uniswap"
+                    }
+                  }
+                },
+                {
+                  "contract_address": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+                  "platform": {
+                    "name": "World Chain Mainnet",
+                    "coin": {
+                      "id": "13502",
+                      "name": "Worldcoin",
+                      "symbol": "WLD",
+                      "slug": "worldcoin-org"
+                    }
+                  }
+                },
+                {
+                  "contract_address": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+                  "platform": {
+                    "name": "zkLink Nova",
+                    "coin": {
+                      "id": "13039",
+                      "name": "zkLink",
+                      "symbol": "ZKL",
+                      "slug": "zklink"
+                    }
+                  }
+                },
+                {
+                  "contract_address": "0x6f9ec4f83ef69b923fa1dc00189e591728df0ac0",
+                  "platform": {
+                    "name": "Krown",
+                    "coin": {
+                      "id": "35141",
+                      "name": "Krown Network",
+                      "symbol": "KROWN",
+                      "slug": "krown-network"
+                    }
+                  }
+                },
+                {
+                  "contract_address": "0xCA326ae4fE47d07e7D20421170DADAcD92eD694C",
+                  "platform": {
+                    "name": "Anubis",
+                    "coin": {
+                      "id": "40093",
+                      "name": "Anubis",
+                      "symbol": "-",
+                      "slug": "anubis"
+                    }
+                  }
+                },
+                {
+                  "contract_address": "0x9253587505c3B7E7b9DEE118AE1AcB53eEC0E4b6",
+                  "platform": {
+                    "name": "Onyx",
+                    "coin": {
+                      "id": "18679",
+                      "name": "Onyxcoin",
+                      "symbol": "XCN",
+                      "slug": "onyxcoin"
+                    }
+                  }
+                },
+                {
+                  "contract_address": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+                  "platform": {
+                    "name": "Robinhood Chain",
+                    "coin": {
+                      "id": "40670",
+                      "name": "Robinhood",
+                      "symbol": "-",
+                      "slug": "robinhood-placeholder"
+                    }
+                  }
+                }
+              ],
+              "infinite_supply": true
+            }
+          },
+          "status": {
+            "timestamp": "2026-12-02T14:20:22.314Z",
+            "error_code": 0,
+            "error_message": null,
+            "elapsed": 6,
+            "credit_count": 1,
+            "notice": null
+          }
+        }
+      }
+    },
+    {
+      "request": {
+        "method": "GET",
+        "url": "https://pro-api.coinmarketcap.com/v2/cryptocurrency/quotes/latest?convert=USD&symbol=ETH",
+        "headers": {
+          "Accept": "application/json",
+          "X-CMC_PRO_API_KEY": "[REDACTED]"
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "data": {
+            "ETH": [
+              {
+                "tags": [
+                  {
+                    "slug": "pos",
+                    "name": "PoS",
+                    "category": "ALGORITHM"
+                  },
+                  {
+                    "slug": "smart-contracts",
+                    "name": "Smart Contracts",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "ethereum-ecosystem",
+                    "name": "Ethereum Ecosystem",
+                    "category": "PLATFORM"
+                  },
+                  {
+                    "slug": "coinbase-ventures-portfolio",
+                    "name": "Coinbase Ventures Portfolio",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "three-arrows-capital-portfolio",
+                    "name": "Three Arrows Capital Portfolio",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "polychain-capital-portfolio",
+                    "name": "Polychain Capital Portfolio",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "binance-labs-portfolio",
+                    "name": "YZi Labs Portfolio",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "blockchain-capital-portfolio",
+                    "name": "Blockchain Capital Portfolio",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "boostvc-portfolio",
+                    "name": "BoostVC Portfolio",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "cms-holdings-portfolio",
+                    "name": "CMS Holdings Portfolio",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "dcg-portfolio",
+                    "name": "DCG Portfolio",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "dragonfly-capital-portfolio",
+                    "name": "DragonFly Capital Portfolio",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "electric-capital-portfolio",
+                    "name": "Electric Capital Portfolio",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "fabric-ventures-portfolio",
+                    "name": "Fabric Ventures Portfolio",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "framework-ventures-portfolio",
+                    "name": "Framework Ventures Portfolio",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "hashkey-capital-portfolio",
+                    "name": "Hashkey Capital Portfolio",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "kenetic-capital-portfolio",
+                    "name": "Kenetic Capital Portfolio",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "huobi-capital-portfolio",
+                    "name": "Huobi Capital Portfolio",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "alameda-research-portfolio",
+                    "name": "Alameda Research Portfolio",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "a16z-portfolio",
+                    "name": "a16z Portfolio",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "1confirmation-portfolio",
+                    "name": "1Confirmation Portfolio",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "winklevoss-capital-portfolio",
+                    "name": "Winklevoss Capital Portfolio",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "usv-portfolio",
+                    "name": "USV Portfolio",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "placeholder-ventures-portfolio",
+                    "name": "Placeholder Ventures Portfolio",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "pantera-capital-portfolio",
+                    "name": "Pantera Capital Portfolio",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "multicoin-capital-portfolio",
+                    "name": "Multicoin Capital Portfolio",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "paradigm-portfolio",
+                    "name": "Paradigm Portfolio",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "ethereum-pow-ecosystem",
+                    "name": "Ethereum PoW Ecosystem",
+                    "category": "PLATFORM"
+                  },
+                  {
+                    "slug": "layer-1",
+                    "name": "Layer 1",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "ftx-bankruptcy-estate",
+                    "name": "FTX Bankruptcy Estate ",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "sora-ecosystem",
+                    "name": "Sora Ecosystem",
+                    "category": "PLATFORM"
+                  },
+                  {
+                    "slug": "rsk-rbtc-ecosystem",
+                    "name": "RSK RBTC Ecosystem",
+                    "category": "PLATFORM"
+                  },
+                  {
+                    "slug": "world-liberty-financial-portfolio",
+                    "name": "World Liberty Financial Portfolio",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "us-strategic-crypto-reserve",
+                    "name": "US Strategic Crypto Reserve",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "binance-ecosystem",
+                    "name": "Binance Ecosystem",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "binance-listing",
+                    "name": "Binance Listing",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "abstract-chain-ecosystem",
+                    "name": "Abstract Chain Ecosystem",
+                    "category": "PLATFORM"
+                  },
+                  {
+                    "slug": "unichain-ecosystem",
+                    "name": "Unichain Ecosystem",
+                    "category": "PLATFORM"
+                  },
+                  {
+                    "slug": "soneium-ecosystem",
+                    "name": "Soneium Ecosystem",
+                    "category": "PLATFORM"
+                  },
+                  {
+                    "slug": "sophon-ecosystem",
+                    "name": "Sophon Ecosystem",
+                    "category": "PLATFORM"
+                  },
+                  {
+                    "slug": "sec-cftc-token-taxonomy",
+                    "name": "SEC/CFTC Token Taxonomy",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "sec-cftc-digital-commodities",
+                    "name": "SEC/CFTC Digital Commodities",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "anubis-ecosystem",
+                    "name": "Anubis Ecosystem",
+                    "category": "PLATFORM"
+                  },
+                  {
+                    "slug": "robinhood-ecosystem",
+                    "name": "Robinhood Ecosystem",
+                    "category": "CATEGORY"
+                  }
+                ],
+                "id": 1027,
+                "name": "Ethereum",
+                "symbol": "ETH",
+                "slug": "ethereum",
+                "is_active": 1,
+                "infinite_supply": true,
+                "is_fiat": 0,
+                "circulating_supply": 122271469.78186399,
+                "total_supply": 122271469.78186399,
+                "max_supply": null,
+                "date_added": "2015-08-07T00:00:00.000Z",
+                "num_market_pairs": 14505,
+                "cmc_rank": 2,
+                "last_updated": "2026-12-02T14:20:18.215Z",
+                "tvl_ratio": null,
+                "platform": null,
+                "self_reported_circulating_supply": null,
+                "self_reported_market_cap": null,
+                "minted_market_cap": 203181300593.76,
+                "quote": {
+                  "USD": {
+                    "price": 1661.7228937890623,
+                    "volume_24h": 8868073652.531483,
+                    "volume_change_24h": -27.855081026962,
+                    "cex_volume_24h": 8722061451.908327,
+                    "dex_volume_24h": 146012200.62315008,
+                    "percent_change_1h": -1.186853144751,
+                    "percent_change_24h": -2.040338544888,
+                    "percent_change_7d": 1.624239524278,
+                    "percent_change_30d": -27.368628057293,
+                    "percent_change_60d": -37.9846074511,
+                    "percent_change_90d": -31.868239090191,
+                    "market_cap": 203181300593.7609,
+                    "market_cap_dominance": 9.9366,
+                    "fully_diluted_market_cap": 203181300593.76,
+                    "tvl": null,
+                    "last_updated": "2026-12-02T14:19:02.000Z"
+                  }
+                }
+              },
+              {
+                "tags": [
+                  {
+                    "slug": "defi",
+                    "name": "DeFi",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "near-protocol-ecosystem",
+                    "name": "Near Protocol Ecosystem",
+                    "category": "PLATFORM"
+                  },
+                  {
+                    "slug": "rehypothecated-crypto",
+                    "name": "Rehypothecated Crypto",
+                    "category": "CATEGORY"
+                  }
+                ],
+                "id": 39555,
+                "name": "Bridged ETH (NEAR Intents)",
+                "symbol": "ETH",
+                "slug": "bridged-eth-near-intents",
+                "is_active": 1,
+                "infinite_supply": false,
+                "is_fiat": 0,
+                "circulating_supply": 0,
+                "total_supply": 0,
+                "max_supply": 620,
+                "date_added": "2026-02-09T14:51:15.000Z",
+                "num_market_pairs": 12,
+                "cmc_rank": 7771,
+                "last_updated": "2026-12-02T14:20:03.035Z",
+                "tvl_ratio": null,
+                "platform": {
+                  "id": 6535,
+                  "slug": "near-protocol",
+                  "name": "Near",
+                  "symbol": "NEAR",
+                  "token_address": "eth.omft.near"
+                },
+                "self_reported_circulating_supply": null,
+                "self_reported_market_cap": null,
+                "minted_market_cap": 0,
+                "quote": {
+                  "USD": {
+                    "price": 1663.0805539326743,
+                    "volume_24h": 0,
+                    "volume_change_24h": 0,
+                    "cex_volume_24h": 0,
+                    "dex_volume_24h": 0,
+                    "percent_change_1h": -1.101692347059,
+                    "percent_change_24h": 2.238655866291,
+                    "percent_change_7d": 0.723463517779,
+                    "percent_change_30d": -27.181457200916,
+                    "percent_change_60d": -37.929289838044,
+                    "percent_change_90d": -31.506597627151,
+                    "market_cap": 0,
+                    "market_cap_dominance": 0,
+                    "fully_diluted_market_cap": 1031109.94,
+                    "tvl": null,
+                    "last_updated": "2026-12-02T14:19:02.000Z"
+                  }
+                }
+              },
+              {
+                "tags": [
+                  {
+                    "slug": "memes",
+                    "name": "Memes",
+                    "category": "INDUSTRY"
+                  }
+                ],
+                "id": 29991,
+                "name": "The Infinite Garden",
+                "symbol": "ETH",
+                "slug": "the-infinite-garden",
+                "is_active": 0,
+                "infinite_supply": false,
+                "is_fiat": 0,
+                "circulating_supply": 0,
+                "total_supply": 10000000,
+                "max_supply": 10000000,
+                "date_added": "2024-03-20T07:20:55.000Z",
+                "num_market_pairs": 3,
+                "cmc_rank": null,
+                "last_updated": "2025-09-02T12:48:00.000Z",
+                "tvl_ratio": null,
+                "platform": {
+                  "id": 1027,
+                  "slug": "ethereum",
+                  "name": "Ethereum",
+                  "symbol": "ETH",
+                  "token_address": "0x5e21d1ee5cf0077b314c381720273ae82378d613"
+                },
+                "self_reported_circulating_supply": 10000000,
+                "self_reported_market_cap": 0,
+                "minted_market_cap": 0,
+                "quote": {
+                  "USD": {
+                    "price": null,
+                    "volume_24h": 0,
+                    "volume_change_24h": 0,
+                    "cex_volume_24h": 0,
+                    "dex_volume_24h": 0,
+                    "percent_change_1h": 0,
+                    "percent_change_24h": 0,
+                    "percent_change_7d": 3.79042719,
+                    "percent_change_30d": 10.21047519,
+                    "percent_change_60d": 43.02046306,
+                    "percent_change_90d": -8.16493915,
+                    "market_cap": null,
+                    "market_cap_dominance": 0,
+                    "fully_diluted_market_cap": 48976.35,
+                    "tvl": null,
+                    "last_updated": "2026-12-02T14:19:02.000Z"
+                  }
+                }
+              },
+              {
+                "tags": [],
+                "id": 33661,
+                "name": "THE TICKER IS",
+                "symbol": "ETH",
+                "slug": "the-ticker-is",
+                "is_active": 0,
+                "infinite_supply": false,
+                "is_fiat": 0,
+                "circulating_supply": 0,
+                "total_supply": 100000000000,
+                "max_supply": 100000000000,
+                "date_added": "2024-10-28T05:06:52.000Z",
+                "num_market_pairs": 1,
+                "cmc_rank": null,
+                "last_updated": "2025-04-06T01:30:00.000Z",
+                "tvl_ratio": null,
+                "platform": {
+                  "id": 1027,
+                  "slug": "ethereum",
+                  "name": "Ethereum",
+                  "symbol": "ETH",
+                  "token_address": "0xC94729d93cB660BB346ce0084393015F99810919"
+                },
+                "self_reported_circulating_supply": 100000000000,
+                "self_reported_market_cap": 0,
+                "minted_market_cap": 0,
+                "quote": {
+                  "USD": {
+                    "price": null,
+                    "volume_24h": 0,
+                    "volume_change_24h": 0,
+                    "cex_volume_24h": 0,
+                    "dex_volume_24h": 0,
+                    "percent_change_1h": 0,
+                    "percent_change_24h": 0,
+                    "percent_change_7d": -10.03240807,
+                    "percent_change_30d": -35.68818306,
+                    "percent_change_60d": -50.45315372,
+                    "percent_change_90d": -70.87066511,
+                    "market_cap": null,
+                    "market_cap_dominance": 0,
+                    "fully_diluted_market_cap": 5484.76,
+                    "tvl": null,
+                    "last_updated": "2026-12-02T14:19:02.000Z"
+                  }
+                }
+              },
+              {
+                "tags": [
+                  {
+                    "slug": "memes",
+                    "name": "Memes",
+                    "category": "INDUSTRY"
+                  }
+                ],
+                "id": 37697,
+                "name": "VitalikTrumpXiMuskPepeShrekMarioPacRoseETH9999Inu",
+                "symbol": "ETH",
+                "slug": "vitaliktrumpximuskpepeshrekmariopacroseeth9999inu",
+                "is_active": 0,
+                "infinite_supply": false,
+                "is_fiat": 0,
+                "circulating_supply": 0,
+                "total_supply": 1000000000000000,
+                "max_supply": 1000000000000000,
+                "date_added": "2025-08-11T07:26:41.000Z",
+                "num_market_pairs": 1,
+                "cmc_rank": null,
+                "last_updated": "2026-07-19T18:53:00.000Z",
+                "tvl_ratio": null,
+                "platform": {
+                  "id": 1027,
+                  "slug": "ethereum",
+                  "name": "Ethereum",
+                  "symbol": "ETH",
+                  "token_address": "0x9995de128a10c537695e45d8df40246bb1588eee"
+                },
+                "self_reported_circulating_supply": 1000000000000000,
+                "self_reported_market_cap": 0,
+                "minted_market_cap": 3925.3,
+                "quote": {
+                  "USD": {
+                    "price": null,
+                    "volume_24h": 0,
+                    "volume_change_24h": 0,
+                    "cex_volume_24h": 0,
+                    "dex_volume_24h": 0,
+                    "percent_change_1h": 0,
+                    "percent_change_24h": 0,
+                    "percent_change_7d": 2.83149614,
+                    "percent_change_30d": -47.26491889,
+                    "percent_change_60d": -47.26491889,
+                    "percent_change_90d": -47.26491889,
+                    "market_cap": null,
+                    "market_cap_dominance": 0,
+                    "fully_diluted_market_cap": 3925.3,
+                    "tvl": null,
+                    "last_updated": "2026-12-02T14:19:02.000Z"
+                  }
+                }
+              },
+              {
+                "tags": [
+                  {
+                    "slug": "memes",
+                    "name": "Memes",
+                    "category": "INDUSTRY"
+                  }
+                ],
+                "id": 37402,
+                "name": "Shrek2HulkSimbaAnusHannahMontanInu",
+                "symbol": "ETH",
+                "slug": "shrek2hulksimbaanushannahmontaninu",
+                "is_active": 0,
+                "infinite_supply": false,
+                "is_fiat": 0,
+                "circulating_supply": 799935318,
+                "total_supply": 900000000,
+                "max_supply": 1000000000,
+                "date_added": "2025-07-17T14:21:37.000Z",
+                "num_market_pairs": 1,
+                "cmc_rank": null,
+                "last_updated": "2026-04-10T09:13:00.000Z",
+                "tvl_ratio": null,
+                "platform": {
+                  "id": 1027,
+                  "slug": "ethereum",
+                  "name": "Ethereum",
+                  "symbol": "ETH",
+                  "token_address": "0x666E3ED8a1995b2F1972b0187983E75b0c8978aB"
+                },
+                "self_reported_circulating_supply": 900000000,
+                "self_reported_market_cap": 0,
+                "minted_market_cap": 7212.23,
+                "quote": {
+                  "USD": {
+                    "price": null,
+                    "volume_24h": 0,
+                    "volume_change_24h": 0,
+                    "cex_volume_24h": 0,
+                    "dex_volume_24h": 0,
+                    "percent_change_1h": 0,
+                    "percent_change_24h": 0,
+                    "percent_change_7d": -2.9408142,
+                    "percent_change_30d": -6.94013122,
+                    "percent_change_60d": -0.89214095,
+                    "percent_change_90d": -49.93469083,
+                    "market_cap": null,
+                    "market_cap_dominance": 0,
+                    "fully_diluted_market_cap": 8013.59,
+                    "tvl": null,
+                    "last_updated": "2026-12-02T14:19:02.000Z"
+                  }
+                }
+              }
+            ]
+          },
+          "status": {
+            "timestamp": "2026-12-02T14:20:22.374Z",
+            "error_code": 0,
+            "error_message": null,
+            "elapsed": 3,
+            "credit_count": 0,
+            "notice": null
+          }
+        }
+      }
+    },
+    {
+      "request": {
+        "method": "GET",
+        "url": "https://pro-api.coinmarketcap.com/v2/cryptocurrency/quotes/latest?convert=USD&symbol=AERO",
+        "headers": {
+          "Accept": "application/json",
+          "X-CMC_PRO_API_KEY": "[REDACTED]"
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "data": {
+            "AERO": [
+              {
+                "tags": [
+                  {
+                    "slug": "decentralized-exchange-dex-token",
+                    "name": "Decentralized Exchange (DEX) Token",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "defi",
+                    "name": "DeFi",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "amm",
+                    "name": "AMM",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "base-ecosystem",
+                    "name": "Base Ecosystem",
+                    "category": "PLATFORM"
+                  },
+                  {
+                    "slug": "made-in-america",
+                    "name": "Made in America",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "binance-ecosystem",
+                    "name": "Binance Ecosystem",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "binance-listing",
+                    "name": "Binance Listing",
+                    "category": "CATEGORY"
+                  }
+                ],
+                "id": 29270,
+                "name": "Aero",
+                "symbol": "AERO",
+                "slug": "aerodrome-finance",
+                "is_active": 1,
+                "infinite_supply": true,
+                "is_fiat": 0,
+                "circulating_supply": 827638417.945223,
+                "total_supply": 2159526056.726254,
+                "max_supply": null,
+                "date_added": "2024-02-02T07:15:19.000Z",
+                "num_market_pairs": 528,
+                "cmc_rank": 90,
+                "last_updated": "2026-12-02T14:20:17.067Z",
+                "tvl_ratio": null,
+                "platform": {
+                  "id": 27716,
+                  "slug": "base",
+                  "name": "Base",
+                  "symbol": "-",
+                  "token_address": "0x3f5bF3EdAc59d650D8fDf9657a71F2f904A3a4Ee"
+                },
+                "self_reported_circulating_supply": 1076940517.7,
+                "self_reported_market_cap": 433716720.7817579,
+                "minted_market_cap": 869706863.45,
+                "quote": {
+                  "USD": {
+                    "price": 0.40273043278939663,
+                    "volume_24h": 29621693.363605525,
+                    "volume_change_24h": -27.375488453847,
+                    "cex_volume_24h": 16405284.608860772,
+                    "dex_volume_24h": 13216408.754744763,
+                    "percent_change_1h": 1.715132499434,
+                    "percent_change_24h": 0.827953933716,
+                    "percent_change_7d": 6.292603613397,
+                    "percent_change_30d": -35.051825189002,
+                    "percent_change_60d": -49.345994512552,
+                    "percent_change_90d": -19.211998666371,
+                    "market_cap": 333315178.2522112,
+                    "market_cap_dominance": 0.0163,
+                    "fully_diluted_market_cap": 869706863.45,
+                    "tvl": null,
+                    "last_updated": "2026-12-02T14:19:02.000Z"
+                  }
+                }
+              },
+              {
+                "tags": [
+                  {
+                    "slug": "elrond-ecosystem",
+                    "name": "Elrond Ecosystem",
+                    "category": "PLATFORM"
+                  },
+                  {
+                    "slug": "multiversx-ecosystem",
+                    "name": "MultiversX Ecosystem",
+                    "category": "PLATFORM"
+                  }
+                ],
+                "id": 17706,
+                "name": "Aerovek Aviation",
+                "symbol": "AERO",
+                "slug": "aerovek-aviation",
+                "is_active": 1,
+                "infinite_supply": false,
+                "is_fiat": 0,
+                "circulating_supply": 0,
+                "total_supply": 100000000,
+                "max_supply": 100000000,
+                "date_added": "2022-01-28T06:53:53.000Z",
+                "num_market_pairs": 1,
+                "cmc_rank": 5834,
+                "last_updated": "2026-12-02T14:20:18.023Z",
+                "tvl_ratio": null,
+                "platform": {
+                  "id": 6892,
+                  "slug": "multiversx-egld",
+                  "name": "MultiversX",
+                  "symbol": "EGLD",
+                  "token_address": "AERO-458bbf"
+                },
+                "self_reported_circulating_supply": 10900000,
+                "self_reported_market_cap": 194.985250419139,
+                "minted_market_cap": 1788.86,
+                "quote": {
+                  "USD": {
+                    "price": 0.000017888555084325,
+                    "volume_24h": 0,
+                    "volume_change_24h": 0,
+                    "cex_volume_24h": 0,
+                    "dex_volume_24h": 0,
+                    "percent_change_1h": -0.063715141552,
+                    "percent_change_24h": -3.039035490005,
+                    "percent_change_7d": 2.914386573388,
+                    "percent_change_30d": -26.658846741363,
+                    "percent_change_60d": -37.320310670495,
+                    "percent_change_90d": -66.530141982723,
+                    "market_cap": 0,
+                    "market_cap_dominance": 0,
+                    "fully_diluted_market_cap": 1788.86,
+                    "tvl": null,
+                    "last_updated": "2026-12-02T14:19:02.000Z"
+                  }
+                }
+              }
+            ]
+          },
+          "status": {
+            "timestamp": "2026-12-02T14:20:22.894Z",
+            "error_code": 0,
+            "error_message": null,
+            "elapsed": 4,
+            "credit_count": 1,
+            "notice": null
+          }
+        }
+      }
+    },
+    {
+      "request": {
+        "method": "GET",
+        "url": "https://pro-api.coinmarketcap.com/v1/cryptocurrency/info?symbol=AERO",
+        "headers": {
+          "Accept": "application/json",
+          "X-CMC_PRO_API_KEY": "[REDACTED]"
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "data": {
+            "AERO": {
+              "id": 17706,
+              "name": "Aerovek Aviation",
+              "symbol": "AERO",
+              "category": "token",
+              "description": "Aerovek Aviation (AERO) is a cryptocurrency launched in 2022and operates on the MultiversX platform. Aerovek Aviation has a current supply of 100,000,000 with 0 in circulation. The last known price of Aerovek Aviation is 0.0000179 USD and is down -2.99 over the last 24 hours. It is currently trading on 1 active market(s) with $0.00 traded over the last 24 hours. More information can be found at https://aerovek.com.",
+              "slug": "aerovek-aviation",
+              "logo": "https://s2.coinmarketcap.com/static/img/coins/64x64/17706.png",
+              "subreddit": "Aerovek",
+              "notice": "",
+              "tags": [
+                "elrond-ecosystem",
+                "multiversx-ecosystem"
+              ],
+              "tag-names": [
+                "Elrond Ecosystem",
+                "MultiversX Ecosystem"
+              ],
+              "tag-groups": [
+                "PLATFORM",
+                "PLATFORM"
+              ],
+              "urls": {
+                "website": [
+                  "https://aerovek.com",
+                  "https://aerovek.com/dashboard"
+                ],
+                "twitter": [
+                  "https://twitter.com/AeroFoundation"
+                ],
+                "message_board": [
+                  "https://aerovek.com/lounge"
+                ],
+                "chat": [
+                  "https://t.me/aerovekaviation"
+                ],
+                "facebook": [
+                  "https://www.facebook.com/aerovek"
+                ],
+                "explorer": [
+                  "https://explorer.multiversx.com/tokens/AERO-458bbf",
+                  "https://explorer.elrond.com/tokens/AERO-458bbf"
+                ],
+                "reddit": [
+                  "https://reddit.com/r/Aerovek"
+                ],
+                "technical_doc": [
+                  "https://uploads-ssl.webflow.com/61cf555540038a4e252a418b/620437a07bee6f3a09609b4c_Aerovek_Whitepaper_2022_Final.pdf"
+                ],
+                "source_code": [
+                  "https://github.com/Aerovek"
+                ],
+                "announcement": [
+                  "https://www.aerovek.io/blog"
+                ]
+              },
+              "platform": {
+                "id": "6892",
+                "name": "MultiversX",
+                "symbol": "EGLD",
+                "slug": "multiversx-egld",
+                "token_address": "AERO-458bbf"
+              },
+              "date_added": "2022-01-28T06:53:53.000Z",
+              "twitter_username": "AeroFoundation",
+              "is_hidden": 0,
+              "date_launched": "2022-02-02T00:00:00.000Z",
+              "contract_address": [
+                {
+                  "contract_address": "AERO-458bbf",
+                  "platform": {
+                    "name": "MultiversX",
+                    "coin": {
+                      "id": "6892",
+                      "name": "MultiversX",
+                      "symbol": "EGLD",
+                      "slug": "multiversx-egld"
+                    }
+                  }
+                }
+              ],
+              "self_reported_circulating_supply": 10900000,
+              "self_reported_market_cap": 194.985250419139,
+              "infinite_supply": false
+            }
+          },
+          "status": {
+            "timestamp": "2026-12-02T14:20:23.437Z",
+            "error_code": 0,
+            "error_message": null,
+            "elapsed": 10,
+            "credit_count": 1,
+            "notice": null
+          }
+        }
+      }
+    },
+    {
+      "request": {
+        "method": "GET",
+        "url": "https://pro-api.coinmarketcap.com/v2/cryptocurrency/quotes/latest?convert=USD&symbol=AERO",
+        "headers": {
+          "Accept": "application/json",
+          "X-CMC_PRO_API_KEY": "[REDACTED]"
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "data": {
+            "AERO": [
+              {
+                "tags": [
+                  {
+                    "slug": "decentralized-exchange-dex-token",
+                    "name": "Decentralized Exchange (DEX) Token",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "defi",
+                    "name": "DeFi",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "amm",
+                    "name": "AMM",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "base-ecosystem",
+                    "name": "Base Ecosystem",
+                    "category": "PLATFORM"
+                  },
+                  {
+                    "slug": "made-in-america",
+                    "name": "Made in America",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "binance-ecosystem",
+                    "name": "Binance Ecosystem",
+                    "category": "CATEGORY"
+                  },
+                  {
+                    "slug": "binance-listing",
+                    "name": "Binance Listing",
+                    "category": "CATEGORY"
+                  }
+                ],
+                "id": 29270,
+                "name": "Aero",
+                "symbol": "AERO",
+                "slug": "aerodrome-finance",
+                "is_active": 1,
+                "infinite_supply": true,
+                "is_fiat": 0,
+                "circulating_supply": 827638417.945223,
+                "total_supply": 2159526056.726254,
+                "max_supply": null,
+                "date_added": "2024-02-02T07:15:19.000Z",
+                "num_market_pairs": 528,
+                "cmc_rank": 90,
+                "last_updated": "2026-12-02T14:20:17.067Z",
+                "tvl_ratio": null,
+                "platform": {
+                  "id": 27716,
+                  "slug": "base",
+                  "name": "Base",
+                  "symbol": "-",
+                  "token_address": "0x3f5bF3EdAc59d650D8fDf9657a71F2f904A3a4Ee"
+                },
+                "self_reported_circulating_supply": 1076940517.7,
+                "self_reported_market_cap": 433716720.7817579,
+                "minted_market_cap": 869706863.45,
+                "quote": {
+                  "USD": {
+                    "price": 0.40273043278939663,
+                    "volume_24h": 29621693.363605525,
+                    "volume_change_24h": -27.375488453847,
+                    "cex_volume_24h": 16405284.608860772,
+                    "dex_volume_24h": 13216408.754744763,
+                    "percent_change_1h": 1.715132499434,
+                    "percent_change_24h": 0.827953933716,
+                    "percent_change_7d": 6.292603613397,
+                    "percent_change_30d": -35.051825189002,
+                    "percent_change_60d": -49.345994512552,
+                    "percent_change_90d": -19.211998666371,
+                    "market_cap": 333315178.2522112,
+                    "market_cap_dominance": 0.0163,
+                    "fully_diluted_market_cap": 869706863.45,
+                    "tvl": null,
+                    "last_updated": "2026-12-02T14:19:02.000Z"
+                  }
+                }
+              },
+              {
+                "tags": [
+                  {
+                    "slug": "elrond-ecosystem",
+                    "name": "Elrond Ecosystem",
+                    "category": "PLATFORM"
+                  },
+                  {
+                    "slug": "multiversx-ecosystem",
+                    "name": "MultiversX Ecosystem",
+                    "category": "PLATFORM"
+                  }
+                ],
+                "id": 17706,
+                "name": "Aerovek Aviation",
+                "symbol": "AERO",
+                "slug": "aerovek-aviation",
+                "is_active": 1,
+                "infinite_supply": false,
+                "is_fiat": 0,
+                "circulating_supply": 0,
+                "total_supply": 100000000,
+                "max_supply": 100000000,
+                "date_added": "2022-01-28T06:53:53.000Z",
+                "num_market_pairs": 1,
+                "cmc_rank": 5834,
+                "last_updated": "2026-12-02T14:20:18.023Z",
+                "tvl_ratio": null,
+                "platform": {
+                  "id": 6892,
+                  "slug": "multiversx-egld",
+                  "name": "MultiversX",
+                  "symbol": "EGLD",
+                  "token_address": "AERO-458bbf"
+                },
+                "self_reported_circulating_supply": 10900000,
+                "self_reported_market_cap": 194.985250419139,
+                "minted_market_cap": 1788.86,
+                "quote": {
+                  "USD": {
+                    "price": 0.000017888555084325,
+                    "volume_24h": 0,
+                    "volume_change_24h": 0,
+                    "cex_volume_24h": 0,
+                    "dex_volume_24h": 0,
+                    "percent_change_1h": -0.063715141552,
+                    "percent_change_24h": -3.039035490005,
+                    "percent_change_7d": 2.914386573388,
+                    "percent_change_30d": -26.658846741363,
+                    "percent_change_60d": -37.320310670495,
+                    "percent_change_90d": -66.530141982723,
+                    "market_cap": 0,
+                    "market_cap_dominance": 0,
+                    "fully_diluted_market_cap": 1788.86,
+                    "tvl": null,
+                    "last_updated": "2026-12-02T14:19:02.000Z"
+                  }
+                }
+              }
+            ]
+          },
+          "status": {
+            "timestamp": "2026-12-02T14:20:23.606Z",
+            "error_code": 0,
+            "error_message": null,
+            "elapsed": 4,
+            "credit_count": 0,
+            "notice": null
+          }
+        }
+      }
+    },
+    {
+      "request": {
+        "method": "GET",
+        "url": "https://pro-api.coinmarketcap.com/v1/cryptocurrency/listings/latest?start=1&limit=3&convert=USD&sort=market_cap&sort_dir=desc&cryptocurrency_type=all",
+        "headers": {
+          "Accept": "application/json",
+          "X-CMC_PRO_API_KEY": "[REDACTED]"
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "data": [
+            {
+              "id": 1,
+              "name": "Bitcoin",
+              "symbol": "BTC",
+              "slug": "bitcoin",
+              "infinite_supply": false,
+              "circulating_supply": 20119925,
+              "total_supply": 20119925,
+              "max_supply": 21000000,
+              "date_added": "2010-07-13T00:00:00.000Z",
+              "num_market_pairs": 12803,
+              "cmc_rank": 1,
+              "last_updated": "2026-12-02T14:20:22.054Z",
+              "tvl_ratio": null,
+              "platform": null,
+              "self_reported_circulating_supply": null,
+              "self_reported_market_cap": null,
+              "minted_market_cap": 1194306832661.06,
+              "quote": {
+                "USD": {
+                  "price": 59359.407784127376,
+                  "volume_24h": 25970779595.084198,
+                  "cex_volume_24h": 25938727866.033417,
+                  "dex_volume_24h": 32051729.050779402,
+                  "volume_change_24h": -23.310637478884,
+                  "percent_change_1h": -0.889484228579,
+                  "percent_change_24h": -1.773612716363,
+                  "percent_change_7d": 1.869204673571,
+                  "percent_change_30d": -23.718189369686,
+                  "percent_change_60d": -29.992220323855,
+                  "percent_change_90d": -24.868927967936,
+                  "market_cap": 1194306832661.059,
+                  "market_cap_dominance": 58.4198,
+                  "fully_diluted_market_cap": 1246547563466.67,
+                  "tvl": null,
+                  "last_updated": "2026-12-02T14:20:22.054Z"
+                }
+              },
+              "tags": [
+                "mineable",
+                "pow",
+                "sha-256",
+                "store-of-value",
+                "state-channel",
+                "coinbase-ventures-portfolio",
+                "three-arrows-capital-portfolio",
+                "polychain-capital-portfolio",
+                "binance-labs-portfolio",
+                "blockchain-capital-portfolio",
+                "boostvc-portfolio",
+                "cms-holdings-portfolio",
+                "dcg-portfolio",
+                "dragonfly-capital-portfolio",
+                "electric-capital-portfolio",
+                "fabric-ventures-portfolio",
+                "framework-ventures-portfolio",
+                "galaxy-digital-portfolio",
+                "huobi-capital-portfolio",
+                "alameda-research-portfolio",
+                "a16z-portfolio",
+                "1confirmation-portfolio",
+                "winklevoss-capital-portfolio",
+                "usv-portfolio",
+                "placeholder-ventures-portfolio",
+                "pantera-capital-portfolio",
+                "multicoin-capital-portfolio",
+                "paradigm-portfolio",
+                "bitcoin-ecosystem",
+                "layer-1",
+                "ftx-bankruptcy-estate",
+                "2017-2018-alt-season",
+                "us-strategic-crypto-reserve",
+                "binance-ecosystem",
+                "binance-listing",
+                "sec-cftc-token-taxonomy",
+                "sec-cftc-digital-commodities"
+              ]
+            },
+            {
+              "id": 1027,
+              "name": "Ethereum",
+              "symbol": "ETH",
+              "slug": "ethereum",
+              "infinite_supply": true,
+              "circulating_supply": 122271469.78186399,
+              "total_supply": 122271469.78186399,
+              "max_supply": null,
+              "date_added": "2015-08-07T00:00:00.000Z",
+              "num_market_pairs": 14505,
+              "cmc_rank": 2,
+              "last_updated": "2026-12-02T14:20:22.106Z",
+              "tvl_ratio": null,
+              "platform": null,
+              "self_reported_circulating_supply": null,
+              "self_reported_market_cap": null,
+              "minted_market_cap": 203191901205.15,
+              "quote": {
+                "USD": {
+                  "price": 1661.8095911306673,
+                  "volume_24h": 8868073652.531483,
+                  "cex_volume_24h": 8722061451.908327,
+                  "dex_volume_24h": 146012200.62315008,
+                  "volume_change_24h": -27.855081026962,
+                  "percent_change_1h": -1.181697750202,
+                  "percent_change_24h": -2.035227679373,
+                  "percent_change_7d": 1.629541582427,
+                  "percent_change_30d": -27.364838648789,
+                  "percent_change_60d": -37.981371911834,
+                  "percent_change_90d": -31.864684440633,
+                  "market_cap": 203191901205.1451,
+                  "market_cap_dominance": 9.9382,
+                  "fully_diluted_market_cap": 203191901205.15,
+                  "tvl": null,
+                  "last_updated": "2026-12-02T14:20:22.106Z"
+                }
+              },
+              "tags": [
+                "pos",
+                "smart-contracts",
+                "ethereum-ecosystem",
+                "coinbase-ventures-portfolio",
+                "three-arrows-capital-portfolio",
+                "polychain-capital-portfolio",
+                "binance-labs-portfolio",
+                "blockchain-capital-portfolio",
+                "boostvc-portfolio",
+                "cms-holdings-portfolio",
+                "dcg-portfolio",
+                "dragonfly-capital-portfolio",
+                "electric-capital-portfolio",
+                "fabric-ventures-portfolio",
+                "framework-ventures-portfolio",
+                "hashkey-capital-portfolio",
+                "kenetic-capital-portfolio",
+                "huobi-capital-portfolio",
+                "alameda-research-portfolio",
+                "a16z-portfolio",
+                "1confirmation-portfolio",
+                "winklevoss-capital-portfolio",
+                "usv-portfolio",
+                "placeholder-ventures-portfolio",
+                "pantera-capital-portfolio",
+                "multicoin-capital-portfolio",
+                "paradigm-portfolio",
+                "ethereum-pow-ecosystem",
+                "layer-1",
+                "ftx-bankruptcy-estate",
+                "sora-ecosystem",
+                "rsk-rbtc-ecosystem",
+                "world-liberty-financial-portfolio",
+                "us-strategic-crypto-reserve",
+                "binance-ecosystem",
+                "binance-listing",
+                "abstract-chain-ecosystem",
+                "unichain-ecosystem",
+                "soneium-ecosystem",
+                "sophon-ecosystem",
+                "sec-cftc-token-taxonomy",
+                "sec-cftc-digital-commodities",
+                "anubis-ecosystem",
+                "robinhood-ecosystem"
+              ]
+            },
+            {
+              "id": 825,
+              "name": "Tether USDt",
+              "symbol": "USDT",
+              "slug": "tether",
+              "infinite_supply": true,
+              "circulating_supply": 173404691141.52252,
+              "total_supply": 180252248448.6242,
+              "max_supply": null,
+              "date_added": "2015-02-25T00:00:00.000Z",
+              "num_market_pairs": 209385,
+              "cmc_rank": 3,
+              "last_updated": "2026-12-02T14:20:18.134Z",
+              "tvl_ratio": null,
+              "platform": {
+                "id": 1027,
+                "slug": "ethereum",
+                "name": "Ethereum",
+                "symbol": "ETH",
+                "token_address": "0xdac17f958d2ee523a2206206994597c13d831ec7"
+              },
+              "self_reported_circulating_supply": null,
+              "self_reported_market_cap": null,
+              "minted_market_cap": 180039455742.5,
+              "quote": {
+                "USD": {
+                  "price": 0.9988194726670401,
+                  "volume_24h": 49754476822.30357,
+                  "cex_volume_24h": 48391347574.47419,
+                  "dex_volume_24h": 1363129247.8293874,
+                  "volume_change_24h": -19.946859880004,
+                  "percent_change_1h": 0.001460051375,
+                  "percent_change_24h": -0.002464719846,
+                  "percent_change_7d": -0.003102725072,
+                  "percent_change_30d": 0.038273452275,
+                  "percent_change_60d": -0.099038104459,
+                  "percent_change_90d": -0.110402711689,
+                  "market_cap": 173199982163.9665,
+                  "market_cap_dominance": 8.4682,
+                  "fully_diluted_market_cap": 180039455742.5,
+                  "tvl": null,
+                  "last_updated": "2026-12-02T14:20:18.134Z"
+                }
+              },
+              "tags": [
+                "stablecoin",
+                "asset-backed-stablecoin",
+                "usd-stablecoin",
+                "ethereum-pow-ecosystem",
+                "fiat-stablecoin",
+                "tron20-ecosystem",
+                "rsk-rbtc-ecosystem",
+                "venom-ecosystem",
+                "world-liberty-financial-portfolio",
+                "binance-ecosystem",
+                "binance-listing",
+                "peaq-ecosystem",
+                "etherlink-ecosystem",
+                "duckchain-ecosystem",
+                "onus-ecosystem",
+                "sophon-ecosystem",
+                "xlayer-ecosystem"
+              ]
+            }
+          ],
+          "status": {
+            "timestamp": "2026-12-02T14:20:23.980Z",
+            "error_code": 0,
+            "error_message": null,
+            "elapsed": 9,
+            "credit_count": 1,
+            "total_count": 7778,
+            "notice": null
+          }
+        }
+      }
+    }
+  ],
+  "tool_outputs": {
+    "token_price": [
+      {
+        "symbol": "BTC",
+        "price_usd": 59350.03924184746,
+        "change_24h_pct": -1.789115533804,
+        "market_cap_usd": 1194118338293.0278,
+        "asOf": "2026-12-02T14:19:02.000Z"
+      },
+      {
+        "symbol": "ETH",
+        "price_usd": 1661.5796463815095,
+        "change_24h_pct": -2.048783074117,
+        "market_cap_usd": 203163785522.697,
+        "asOf": "2026-12-02T14:19:02.000Z"
+      },
+      {
+        "symbol": "AERO",
+        "price_usd": 0.40273043278939663,
+        "change_24h_pct": 0.827953933716,
+        "market_cap_usd": 333315178.2522112,
+        "asOf": "2026-12-02T14:19:02.000Z"
+      }
+    ],
+    "token_info": [
+      {
+        "symbol": "BTC",
+        "price_usd": 59350.03924184746,
+        "change_24h_pct": -1.789115533804,
+        "market_cap_usd": 1194118338293.0278,
+        "asOf": "2026-12-02T14:19:02.000Z",
+        "name": "Bitcoin",
+        "slug": "bitcoin",
+        "category": "coin",
+        "description": "Bitcoin (BTC) is a cryptocurrency launched in 2010. Users are able to generate BTC through the process of mining. Bitcoin has a current supply of 20,119,925. The last known price of Bitcoin is 59,399.61903267 USD and is down -1.66 over the last 24 hours. It is currently trading on 12803 active market(s) with $25,929,027,233.14 traded over the last 24 hours. More information can be found at https://bitcoin.org/.",
+        "logo": "https://s2.coinmarketcap.com/static/img/coins/64x64/1.png",
+        "date_added": "2010-07-13T00:00:00.000Z",
+        "tags": [
+          "mineable",
+          "pow",
+          "sha-256",
+          "store-of-value",
+          "state-channel",
+          "coinbase-ventures-portfolio",
+          "three-arrows-capital-portfolio",
+          "polychain-capital-portfolio",
+          "binance-labs-portfolio",
+          "blockchain-capital-portfolio",
+          "boostvc-portfolio",
+          "cms-holdings-portfolio",
+          "dcg-portfolio",
+          "dragonfly-capital-portfolio",
+          "electric-capital-portfolio",
+          "fabric-ventures-portfolio",
+          "framework-ventures-portfolio",
+          "galaxy-digital-portfolio",
+          "huobi-capital-portfolio",
+          "alameda-research-portfolio",
+          "a16z-portfolio",
+          "1confirmation-portfolio",
+          "winklevoss-capital-portfolio",
+          "usv-portfolio",
+          "placeholder-ventures-portfolio",
+          "pantera-capital-portfolio",
+          "multicoin-capital-portfolio",
+          "paradigm-portfolio",
+          "bitcoin-ecosystem",
+          "layer-1",
+          "ftx-bankruptcy-estate",
+          "2017-2018-alt-season",
+          "us-strategic-crypto-reserve",
+          "binance-ecosystem",
+          "binance-listing",
+          "sec-cftc-token-taxonomy",
+          "sec-cftc-digital-commodities"
+        ],
+        "platform": {
+          "id": "1",
+          "name": "Bitcoin",
+          "symbol": "BTC",
+          "slug": "bitcoin"
+        },
+        "links": {
+          "website": [
+            "https://bitcoin.org/"
+          ],
+          "twitter": [],
+          "message_board": [
+            "https://bitcointalk.org"
+          ],
+          "chat": [],
+          "facebook": [],
+          "explorer": [
+            "https://blockchain.info/",
+            "https://live.blockcypher.com/btc/",
+            "https://blockchair.com/bitcoin",
+            "https://explorer.viabtc.com/btc",
+            "https://www.okx.com/web3/explorer/btc"
+          ],
+          "reddit": [
+            "https://reddit.com/r/bitcoin"
+          ],
+          "technical_doc": [
+            "https://bitcoin.org/bitcoin.pdf"
+          ],
+          "source_code": [
+            "https://github.com/bitcoin/bitcoin"
+          ],
+          "announcement": []
+        }
+      },
+      {
+        "symbol": "ETH",
+        "price_usd": 1661.7228937890623,
+        "change_24h_pct": -2.040338544888,
+        "market_cap_usd": 203181300593.7609,
+        "asOf": "2026-12-02T14:19:02.000Z",
+        "name": "Ethereum",
+        "slug": "ethereum",
+        "category": "coin",
+        "description": "Ethereum (ETH) is a cryptocurrency . Ethereum has a current supply of 122,271,469.78186398. The last known price of Ethereum is 1,663.92050645 USD and is down -1.84 over the last 24 hours. It is currently trading on 14505 active market(s) with $8,853,205,604.54 traded over the last 24 hours. More information can be found at https://www.ethereum.org/.",
+        "logo": "https://s2.coinmarketcap.com/static/img/coins/64x64/1027.png",
+        "date_added": "2015-08-07T00:00:00.000Z",
+        "tags": [
+          "pos",
+          "smart-contracts",
+          "ethereum-ecosystem",
+          "coinbase-ventures-portfolio",
+          "three-arrows-capital-portfolio",
+          "polychain-capital-portfolio",
+          "binance-labs-portfolio",
+          "blockchain-capital-portfolio",
+          "boostvc-portfolio",
+          "cms-holdings-portfolio",
+          "dcg-portfolio",
+          "dragonfly-capital-portfolio",
+          "electric-capital-portfolio",
+          "fabric-ventures-portfolio",
+          "framework-ventures-portfolio",
+          "hashkey-capital-portfolio",
+          "kenetic-capital-portfolio",
+          "huobi-capital-portfolio",
+          "alameda-research-portfolio",
+          "a16z-portfolio",
+          "1confirmation-portfolio",
+          "winklevoss-capital-portfolio",
+          "usv-portfolio",
+          "placeholder-ventures-portfolio",
+          "pantera-capital-portfolio",
+          "multicoin-capital-portfolio",
+          "paradigm-portfolio",
+          "ethereum-pow-ecosystem",
+          "layer-1",
+          "ftx-bankruptcy-estate",
+          "sora-ecosystem",
+          "rsk-rbtc-ecosystem",
+          "world-liberty-financial-portfolio",
+          "us-strategic-crypto-reserve",
+          "binance-ecosystem",
+          "binance-listing",
+          "abstract-chain-ecosystem",
+          "unichain-ecosystem",
+          "soneium-ecosystem",
+          "sophon-ecosystem",
+          "sec-cftc-token-taxonomy",
+          "sec-cftc-digital-commodities",
+          "anubis-ecosystem",
+          "robinhood-ecosystem"
+        ],
+        "platform": {
+          "id": "1027",
+          "name": "Ethereum",
+          "symbol": "ETH",
+          "slug": "ethereum",
+          "token_address": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        "links": {
+          "website": [
+            "https://www.ethereum.org/",
+            "https://en.wikipedia.org/wiki/Ethereum"
+          ],
+          "twitter": [
+            "https://twitter.com/ethereum"
+          ],
+          "message_board": [
+            "https://forum.ethereum.org/",
+            "https://ethresear.ch/"
+          ],
+          "chat": [
+            "https://gitter.im/orgs/ethereum/rooms"
+          ],
+          "facebook": [],
+          "explorer": [
+            "https://etherscan.io/",
+            "https://solscan.io/token/2FPyTwcZLUg1MDrwsyoP4D6s1tM7hAkHYRjkNb5w6Pxk",
+            "https://bscscan.com/token/0x2170ed0880ac9a755fd29b2688956bd959f933f8",
+            "https://www.okx.com/web3/explorer/eth"
+          ],
+          "reddit": [
+            "https://reddit.com/r/ethereum"
+          ],
+          "technical_doc": [
+            "https://ethereum.org/en/whitepaper/"
+          ],
+          "source_code": [
+            "https://github.com/ethereum/go-ethereum"
+          ],
+          "announcement": [
+            "https://bitcointalk.org/index.php?topic=428589.0"
+          ]
+        }
+      },
+      {
+        "symbol": "AERO",
+        "price_usd": 0.40273043278939663,
+        "change_24h_pct": 0.827953933716,
+        "market_cap_usd": 333315178.2522112,
+        "asOf": "2026-12-02T14:19:02.000Z",
+        "name": "Aerovek Aviation",
+        "slug": "aerovek-aviation",
+        "category": "token",
+        "description": "Aerovek Aviation (AERO) is a cryptocurrency launched in 2022and operates on the MultiversX platform. Aerovek Aviation has a current supply of 100,000,000 with 0 in circulation. The last known price of Aerovek Aviation is 0.0000179 USD and is down -2.99 over the last 24 hours. It is currently trading on 1 active market(s) with $0.00 traded over the last 24 hours. More information can be found at https://aerovek.com.",
+        "logo": "https://s2.coinmarketcap.com/static/img/coins/64x64/17706.png",
+        "date_added": "2022-01-28T06:53:53.000Z",
+        "tags": [
+          "elrond-ecosystem",
+          "multiversx-ecosystem"
+        ],
+        "platform": {
+          "id": "6892",
+          "name": "MultiversX",
+          "symbol": "EGLD",
+          "slug": "multiversx-egld",
+          "token_address": "AERO-458bbf"
+        },
+        "links": {
+          "website": [
+            "https://aerovek.com",
+            "https://aerovek.com/dashboard"
+          ],
+          "twitter": [
+            "https://twitter.com/AeroFoundation"
+          ],
+          "message_board": [
+            "https://aerovek.com/lounge"
+          ],
+          "chat": [
+            "https://t.me/aerovekaviation"
+          ],
+          "facebook": [
+            "https://www.facebook.com/aerovek"
+          ],
+          "explorer": [
+            "https://explorer.multiversx.com/tokens/AERO-458bbf",
+            "https://explorer.elrond.com/tokens/AERO-458bbf"
+          ],
+          "reddit": [
+            "https://reddit.com/r/Aerovek"
+          ],
+          "technical_doc": [
+            "https://uploads-ssl.webflow.com/61cf555540038a4e252a418b/620437a07bee6f3a09609b4c_Aerovek_Whitepaper_2022_Final.pdf"
+          ],
+          "source_code": [
+            "https://github.com/Aerovek"
+          ],
+          "announcement": [
+            "https://www.aerovek.io/blog"
+          ]
+        }
+      }
+    ]
+  },
+  "warnings": []
+}

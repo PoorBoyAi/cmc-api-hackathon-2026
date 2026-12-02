@@ -1,0 +1,14 @@
+# Local credentials. The API key is supplied only through the environment.
+.env
+.env.*
+!.env.example
+
+# Never commit raw credential material captured beside evidence files.
+evidence/**/*key*
+evidence/**/*.key
+evidence/**/*.secret
+evidence/**/*.raw.json
+
+# Local runtime output.
+node_modules/
+npm-debug.log*
